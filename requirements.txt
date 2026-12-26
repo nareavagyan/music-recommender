@@ -1,0 +1,7 @@
+# Dependencies for the primary Streamlit website.
+# Streamlit 1.67.0 is the version used by the existing app.
+streamlit==1.67.0
+torch
+numpy
+pandas
+scipy
