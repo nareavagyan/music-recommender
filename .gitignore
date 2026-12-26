@@ -1,0 +1,25 @@
+# Python and local settings
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
+.env.*
+
+# Saved models and generated arrays
+*.pt
+*.pth
+*.npz
+*.npy
+*.sqlite*
+*.log
+
+# Datasets and experiment folders
+restart_data/
+restart_run*/
+discovery_run_v1/
+hybrid_improvement_v1/
+train_triplets.txt
+unique_tracks.txt
+larger_prepared_data.json
+larger_user_splits.json

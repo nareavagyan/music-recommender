@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start music website",
+      "type": "process",
+      "command": "/usr/local/bin/python3",
+      "args": ["${workspaceFolder}/website_launcher.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "runOptions": {"runOn": "folderOpen", "instanceLimit": 1},
+      "presentation": {"reveal": "silent", "panel": "dedicated", "close": true},
+      "problemMatcher": []
+    }
+  ]
+}

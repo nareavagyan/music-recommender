@@ -1,0 +1,51 @@
+YOUR INTERACTIVE MUSIC RECOMMENDER
+
+1. Keep these files together in your rec-model project folder:
+   app.py
+   recommender.py
+   music_recommender.pt
+   song_metadata.json
+
+2. Open the folder in VS Code. Choose Terminal > New Terminal.
+
+3. Start the app with:
+   /usr/local/bin/python3 -m streamlit run app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
+
+4. Open the Local URL shown in the terminal, usually http://localhost:8501.
+   Keep the terminal running while using the app.
+
+5. Search for song or artist names. Select between three and ten favorite songs,
+   then click Recommend songs. Try an example fills in real favorites and shows
+   ten recommendations immediately.
+
+To stop the app, click the terminal and press Control+C.
+
+HOW YOUR NOTEBOOK MODEL BECOMES AN INTERACTIVE APP
+
+app.py creates the searchable selection box, buttons, and results table.
+recommender.py loads the trained weights and constructs a binary listening profile.
+It ranks the model's outputs, excludes selected songs, and displays ten results.
+The model is used for predictions here; there is no training loop in the app.
+
+music_recommender.pt is a compact inference copy of your epoch-5 checkpoint.
+It preserves the original song ordering and exact learned weights. The original
+best_larger_autoencoder.pt, notebooks, data splits, and test results are unchanged.
+
+The app runs predictions on the CPU because each request contains one small
+profile. Your training notebook can continue using the Apple GPU.
+
+The metadata file maps the model's song IDs to artists and titles. It was derived
+from the full Million Song Dataset unique_tracks.txt file hosted at:
+https://raw.githubusercontent.com/CSCI305/csci305-ruby-lab/master/unique_tracks.txt
+All 10,000 catalog IDs matched. 33 IDs had conflicting artist/title entries and
+are excluded from this display interface. Duplicate artist/title entries are
+presented once. These display rules do not alter the trained weights or the
+previously measured test results, which used the full 10,000-song catalog.
+
+Suggestions come from patterns in the historical listening data. They do not
+analyze audio or understand free-form descriptions such as 'music for studying'.
+Song scores are rankings rather than calibrated probabilities, so the app shows
+ordered suggestions without labeling scores as percentages.
+
+After the included model and metadata files are installed, the app needs no
+external music API, account, or metadata download to make recommendations.

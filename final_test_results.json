@@ -1,0 +1,14 @@
+{
+  "checkpoint_epoch": 5,
+  "catalog_size": 10000,
+  "autoencoder": {
+    "users": 15607,
+    "recall_at_10": 0.11828980465641897,
+    "ndcg_at_10": 0.0823727654649738
+  },
+  "popularity": {
+    "users": 15607,
+    "recall_at_10": 0.04439914632676949,
+    "ndcg_at_10": 0.02974253287580733
+  }
+}

@@ -1,0 +1,938 @@
+9d8
+< ERROR: <SOFQHZM12A8C142342 TRMWMFG128F92FFEF2> Josipa Lisac  -  razloga  !=  Lisac Josipa  -  1000 razloga
+19d17
+< ERROR: <SODXUTF12AB018A3DA TRMWPCD12903CCE5ED> Lutan Fyah  -  Nuh Matter the Crisis Feat. Midnite  !=  Midnite  -  Nah Matter the Crisis
+29d26
+< ERROR: <SOASCRF12A8C1372E6 TRMHIPJ128F426A2E2> Gaetano Donizetti  -  L'Elisir d'Amore: Act Two: Come sen va contento!  !=  Gianandrea Gavazzeni_ Orchestra E Coro Del Maggio Musicale Fiorentino_ Carlo Bergonzi_ Renata Scotto  -  L'Elisir D'Amore_ Act 2: Come Sen Va Contento (Adina) (Donizetti)
+33d29
+< ERROR: <SOITDUN12A58A7AACA TRMHXGK128F42446AB> C.J. Chenier  -  Ay, Ai Ai  !=  Clifton Chenier  -  Ay_ Ai Ai
+52d47
+< ERROR: <SOLZXUM12AB018BE39 TRMRSOF12903CCF516> 許志安  -  男人最痛  !=  Andy Hui  -  Nan Ren Zui Tong
+126d120
+< ERROR: <SOTJTDT12A8C13A8A6 TRMNKQE128F427C4D8> S  -  h  !=  Sammy Hagar  -  20th Century Man (Live)
+153d146
+< ERROR: <SOGCVWB12AB0184CE2 TRMUNCZ128F932A95D> H  -  Y  !=  Hawkwind  -  25 Years (Alternate Mix)
+230d222
+< ERROR: <SOKDKGD12AB0185E9C TRMOOAH12903CB4B29> 影山ヒロノブ  -  Cha-La Head-Cha-La (2005 ver./DRAGON BALL Z Opening Theme)  !=  Takahashi Hiroki  -  Maka fushigi adventure! (2005 Version/DRAGON BALL Opening Theme)
+235d226
+< ERROR: <SOPPBXP12A8C141194 TRMXJDS128F42AE7CF> Αντώνης Ρέμος  -  O Trellos - Live  !=  Antonis Remos  -  O Trellos
+276d266
+< ERROR: <SODQSLR12A8C133A01 TRWHMXN128F426E03C> John Williams  -  Concerto No. 1 for Guitar and String Orchestra in A Major, Op. 30/II.  Andantino siciliano  !=  English Chamber Orchestra  -  II. Andantino siciliano from Concerto No. 1 for Guitar and String Orchestra in A Major_ Op. 30
+286d275
+< ERROR: <SOFHEGK12A8C130C4B TRWCMGK128F423DE25> V  -  W  !=  Velocity Girl  -  57 Waltz (Album)
+294d282
+< ERROR: <SODJDRW12AB018153D TRWRUJE128F92F354C> 陳奕迅  -  Da Ge Nu - Live  !=  Eason Chan  -  Da Ge Nu
+307d294
+< ERROR: <SOWXIFY12A6D4F80AD TRWBDOK128EF364A68> Angèle Dubeau & La Pietà  -  Sinfonia per archi R.V. 146 en sol majeur: Andante vivace  !=  Tafelmusik & Matthew White  -  Sinfonia Per Archi_ R.V. 146: II. Andante Vivace (Vivaldi)
+360d346
+< ERROR: <SOBRCIA12A8C134025 TRWNFEE128F426BE5A> Larsen  -  Vas Leur Dire (Feat.Soprano)  !=  Soprano - Larsen  -  Va Leur Dire
+369d354
+< ERROR: <SOTWJND12AB01864B0 TRWPQJV128F9339510> Aaron Neville  -  Sweet Little Alice  !=  Aaron and Art Neville  -  Hey Little Alice - Take 7
+389d373
+< ERROR: <SOUDVBF12AB018A14A TRWTEDC12903CAA171> Γιώργος Τσαλίκης  -  Ourane - Live  !=  Giorgos Tsalikis  -  Ourane
+404d387
+< ERROR: <SOFNPTF12A8C13F39E TRWLPQJ128F4284284> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation XIII
+408d390
+< ERROR: <SORKCYV12A8C136055 TRWEWQE128F426A2CB> Gaetano Donizetti  -  L'Elisir d'Amore: Act One: Quanto è bella, quanto è cara!  !=  Gianandrea Gavazzeni_ Orchestra E Coro Del Maggio Musicale Fiorentino_ Carlo Bergonzi_ Renata Scotto  -  L'Elisir D'Amore_ Act 1: Quanto È Bella_ Quanto È Cara! (Nemorino) (Donizetti)
+426,427d407
+< ERROR: <SORIOPF12A58A7CF4D TRWSHIN128F931E1F3> Israel Philharmonic Orchestra  -  Autumn: Allegro (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Allegro
+< ERROR: <SORXFLW12AC9072548 TRWSOYY12903CF6006> Tbilisi Symphony Orchestra  -  The Nutcracker, Op. 71: Act II, Scene III, No. 14 Pas de Deux (The Prince and the Sugar-Plum Fairy)  !=  Swan Lake & The Nutcracker  -  No.14. Pas de deux ( prince and sugar-plum fairy)
+459d438
+< ERROR: <SOWFSFG12A58A7C832 TRWXCCJ128F4277BD4> E  -  Y  !=  Element 101  -  20 Years In The Making
+499d477
+< ERROR: <SOQCDKO12A8C142295 TRGWJZZ128F429173E> F  -  d  !=  Free Diamonds  -  2nd Is My New Favourite Position
+519d496
+< ERROR: <SOVVMAS12A6D4F8791 TRGRGDJ128F14856A1> Phyllis Bryn-Julson  -  Stravinsky : Le rossignol : Act 3 "Ah, j'aime à t'écouter" [La Mort, Le Rossignol, L'Empereur]  !=  Pierre Boulez  -  Stravinsky : Le rossignol : Act 3 "Ah_ j'aime à t'écouter" [La Mort_ Le Rossignol_ L'Empereur]
+526d502
+< ERROR: <SOEFVNE12AB018B504 TRGRKJD12903CB5327> DJ Cam  -  Summer In Paris (Starring Anggun)  !=  Cam starring Anggun  -  Sumer in Paris
+536d511
+< ERROR: <SOIOYBR12A81C22B33 TRGFMGS128F42349AC> Sly & The Family Stone  -  Back On The Right Track - Original  !=  Sly Stone  -  Back On The Right Track (Album Version)
+543d517
+< ERROR: <SOKHASG12AC909731A TRGFEVS12903CEFAEF> S  -  d  !=  Steven Halpern  -  3rd Chakra: Keynote E - Spectrum Suite (Solo Electric Piano)
+578d551
+< ERROR: <SOWQFFH12AB01820C9 TRGIEJY128F9312D52> 李雲迪  -  Chopin: Scherzo No.3 in C sharp minor, Op.39  !=  Yundi Li  -  Scherzo No.3 in C sharp minor_ Op.39
+594d566
+< ERROR: <SOEKZRQ12AB0184D4A TRGNKWM128F932D3A8> Christoph Genz  -  Easter oratorio BWV 212: Sinfonia  !=  Neues Bachisches Collegium Musicum Leipzig  -  BACH - Sinfonia (BWV 212)
+601,602d572
+< ERROR: <SOWEKQW12AB0182A3F TRGPOUQ12903CAD45D> Ensemble Baroque de Limoges  -  Trio en Ut Majeur, Op. 5, No. 2: II. Adagio  !=  Quatuor mosaïques  -  Trio en Ut Majeur OPUS 5 N°2
+< ERROR: <SOQIFMX12A8C131A30 TRGPXCL128F424BDE3> Jean C. Roché  -  Rainette verte  !=  Biosphere: Nature Sounds (Biosphere: Sons De La Nature)  -  Choeur De Rainettes Vertes
+618d587
+< ERROR: <SOUIAZM12AAF3B3173 TRGUNGF128F9306634> Fiesta Navideña 20 Exitos  -  Regalo de Reyes / Dinastia Norteña  !=  Dinastia Norteña  -  Regalo de Reys
+621d589
+< ERROR: <SOAIIUJ12A8C137819 TRGUDVB128F42643A3> Academy of St Martin-in-the-Fields/Sir Neville Marriner  -  Holberg Suite Op. 40 - Prelude  !=  Academy/Marriner  -  Prelude (Holberg Suite Op 40_ Movement 1)
+643d610
+< ERROR: <SOCJWOU12A58A7E7E8 TRGJHGE128F429AE53> D  -  h  !=  Dynamite Boy  -  29th And Rio Grande
+647d613
+< ERROR: <SOATSWA12AB017ED16 TRGJDWW128F932302C> Kidz Bop  -  Things  !=  Kidz Bop Kids  -  7 Things
+664d629
+< ERROR: <SOKHOXJ12A6D4FBBDA TRGVDMU128F42455F2> Radio-Symphonieorchester Ljubljana  -  Symphony No.3: in D Minor: 4th Movement  !=  Gustav Mahler  -  Symphonie Nr. 3 - 4. Satz
+692d656
+< ERROR: <SOQRCMG12A6D4F9653 TRGXVYM128F1495AE0> Hot Boy$  -  Strikes  !=  Hot Boys  -  3 Strikes
+713d676
+< ERROR: <SONEFUX12A8C144455 TRHMBSZ128F92D2B67> The Dovells  -  2-3  !=  Len Barry  -  1-2-3
+715d677
+< ERROR: <SOCOOCV12AB01820CC TRHMELD128F9312D53> 李雲迪  -  Chopin: Scherzo No.4 in E, Op.54  !=  Yundi Li  -  Scherzo No.4 in E_ Op.54
+720d681
+< ERROR: <SOJYSPZ12A8C133B90 TRHWULC128F423B519> S  -  H  !=  Steven Halpern  -  48 Hours (Subliminal Self-Help)
+767d727
+< ERROR: <SOHVPLU12A8C141AE9 TRHBTCD128F9300520> Peter Herbolzheimer R C & B  -  Cherokee  !=  Peter Herbolzheimer Rhythm Combination And Brass  -  Cherokee featuring Dianne Revves
+774,775d733
+< ERROR: <SOQWEQY12AB018BD97 TRHFLPS12903CB0579> Armonie Symphony Orchestra  -  Swan Lake, Ballet suite, op. 20a: II. Waltz  !=  Pyotr Il'yich Tchaikovsky  -  Waltz From  Swan Lake
+< ERROR: <SOGGRXU12AAF3B3012 TRHFJDB128F92F0CC6> Сергей Сергеевич Прокофьев  -  Pictures at an Exhibition - Bydlo and Ballet of the Unhatched Chicks  !=  Sergei Prokofiev  -  Pictures at an Exhibition (Bydlo; Ballet of Chicks in Their Eggs)
+801d758
+< ERROR: <SOPYVJT12A67ADEB83 TRHAZSA128EF34288C> T  -  Y  !=  The Japonize Elephants  -  40 Years of Our Family
+807d763
+< ERROR: <SOGXJVF12AB0182A44 TRHNGYM12903CAD463> Ensemble Baroque de Limoges  -  Trio en Ut Majeur, Op. 5, No. 2: III. Minuetto  !=  Quatuor mosaïques  -  Trio en Ut Majeur OPUS 5 N°2
+811d766
+< ERROR: <SOROBMS12A58A78E9B TRHNBVG128F932D585> Ronny & The Daytonas  -  G.T.O.  !=  Ronnie And The Daytones  -  Little GTO
+827d781
+< ERROR: <SOYTFCA12A58A799B4 TRHTRUH128F931E1EF> Israel Philharmonic Orchestra  -  Spring: Allegro (Danza Pastorale) (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Allegro
+851,852d804
+< ERROR: <SOCMCCW12AB0188E20 TRHLQNP12903CCD11F> London Philharmonic Orchestra & Choir  -  Since By Man Came Death  !=  21st Century Symphony Orchestra  -  Since My Man Came Death - for As in Adam_ Even So in Christ
+< ERROR: <SOARBOI12A8C144282 TRHLNVR128F92E9E88> Jan Peerce  -  When You And I Were Young, Maggie (original)  !=  Philharmonia Orchestra  -  When You And I Were Young_ Maggie
+858d809
+< ERROR: <SOYLFQL12A8AE47AFB TRHLXRH128F42597A3> L  -  8  !=  Leftfield  -  6/8 War
+865d815
+< ERROR: <SOKXGYF12A6D4F9494 TRHEUXT128F147B343> Orchestre de Chambre  -  Pieces for Piano, Op. 76: 6. Intermezzo in A Major  !=  Helene Grimaud  -  Brahms - Intermezzo In A Major Op. 118 No. 2
+877d826
+< ERROR: <SOMCAQZ12A6D4F7FD9 TRHSNBA128F421A05F> Lil' Mo' Yin Yang  -  Reach - Little More' Mix  !=  Lil' Mo' Yang  -  Reach
+892,893d840
+< ERROR: <SOQDSYF12AB0181FD1 TRHVERQ128F9304A42> Ludwig van Beethoven  -   toby spence - 19. judy, lovely matchless creature  !=  Toby Spence / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.19 Judy_ lovely_ matchless creature (A. Boswell)
+< ERROR: <SOXQOIJ12AB0182A2B TRHVSSF12903CAD45B> Ensemble Baroque de Limoges  -  Trio en Ut Majeur, Op. 5, No. 2: I. Allegro  !=  Quatuor mosaïques  -  Trio en Ut Majeur OPUS 5 N°2
+901d847
+< ERROR: <SOKGBKL12A8C132EEE TRHDRUX128F4266C57> John Travolta  -  Dream Drummin'/Soft Music (From "Over Here!")  !=  Original Broadway Cast  -  Over Here!/Dream Drummin'/Soft Music (John Travolta_ Phyllis Somerville_ The Big Band and Company)
+924d869
+< ERROR: <SOLKGCB12AB018BB54 TRHXWEU12903CB76A6> A  -  T  !=  Arcángel - Rafael Rodríguez  -  Tientos. Sin taconeo
+940d884
+< ERROR: <SOUPQTT12AC468EE3B TRHKHCP12903D0D3C2> Peyton  -  Til You Come Back (Deep City Soul (Send Your Soul Back) Mix)  !=  Noferini  -  Till You Come Back
+946d889
+< ERROR: <SONITIO12AF72A1024 TRHKKCS128F9302433> Olivier Messiaen  -  Les Corps Glorieux - Les Mystère De La Sainte Trinité  !=  Timothy Byram-Wigfield  -  Les Corps Glorieux: VII. Le Mystère de la Sainte Trinité
+950d892
+< ERROR: <SOOJGFY12A81C1FBC6 TRHYQFL128F4251B15> F  -  n  !=  Funky  -  3 nochi I 2 dnia
+952d893
+< ERROR: <SOLFQBT12A8C133D0C TRHYICR128F424FB0E> Bulgarian State Radio & Television Female Vocal Choir  -  Nazdrave ti, Chorbadjiio  !=  The Mystery Of Bulgarian Voices Choir & Dora Hristova  -  Cheers To you_ Master Of The House (Nazdrave Ti_ Chorbadjiio) - For The Young Hostess
+960d900
+< ERROR: <SOFSUZA12A6D4F749E TRCMIMS128F14A014D> M.A.N.D.Y.  -  quiet - marlow feat.dehlia  !=  Marlow  -  Quiet
+963d902
+< ERROR: <SOCOSDR12A8C13B73C TRCMLKQ128F426F726> Michael Mayer  -  Und 4  !=  M. Mayer  -  17 Und 4
+991,992d929
+< ERROR: <SOAHGTB12A6701E512 TRCHWGE128F14AAEC3> Daniel Barenboim  -  Tchaikovsky : Symphony No.4 in F minor Op.36 : IV Finale - Allegro con fuoco  !=  Royal Philharmonic Orchestra/Sir Thomas Beecham  -  Symphony No. 4 in F minor Op. 36 (2007 Digital Remaster): IV. Allegro con fuoco
+< ERROR: <SODBWRW12AB01800CC TRCHBVF128F93150F7> AP.9  -  Dollas & Cents  !=  Freejack  -  Dollas and Cents
+1005d941
+< ERROR: <SOXVUMF12A58A765B1 TRCCFXQ128F42423EC> T  -  v  !=  The Veronicas  -  4ever (E Smoove Club Edit)
+1024d959
+< ERROR: <SOBIEIE12AB018D314 TRCBIXV12903CD032B> Budapest Philharmonic Orchestra  -  "Ich liebe dich", Nr. 3, op. 5  !=  Budapest Strings  -  Ich liebe dich"_ Nr. 3_ op. 5
+1028,1029d962
+< ERROR: <SOMTAAS12A8C139DF6 TRCBSOL128F426D338> Patricia Petibon  -  Trois No`ls Québécois: D'où viens-tu, bergère?  !=  Catherine King/Matthew Schwinghammer/The American Boychoir  -  Trois Noëls québècois (trad): D'où viens-tu_ bergère?
+< ERROR: <SOGSESK12AC468DD2A TRCBYUA12903CEDADB> Frédéric Chopin  -  Waltz, op. 42  !=  Vladimir Ashkenazy  -  Waltz No.5 in A flat_ Op.42 - "Grande valse
+1080d1012
+< ERROR: <SOJWTUC12A8C1380C4 TRCAVHH128F42915CA> Boney M.  -  Ma Baker - Club Mix  !=  Boney M. 2000  -  Ma Baker
+1090d1021
+< ERROR: <SOLXOSV12A8C13A666 TRCNJSG128F4297E34> Kathleen Battle  -  Rossini : L'italiana in Algeri : Act 2 "Son l'aure seconde, son placide l'onde" [Chorus, Lindoro, Isabella, Taddeo, Mustafà]  !=  Marilyn Horne_ Ernesto Palacio_ Domenico Trimarchi_ Samuel Ramey_ Claudio Scimone_ Prague Philharmonic Chorus & I Solisti Veneti  -  Rossini : L'italiana in Algeri : Act 2 "Son l'aure seconde_ son placide l'onde" [Chorus_ Lindoro_ Isabella_ Taddeo_ Mustafà]
+1099d1029
+< ERROR: <SOWVAPC12A58A7AFAF TRCPNVK128F4276004> Frankie Feliciano  -  Jazzie Joint/Give A Little Love (Club Mix)  !=  Jazzie Joint  -  Give A Little Love (Frankie Feliciano Extended Mix)
+1101d1030
+< ERROR: <SOHKEZT12A58A7D935 TRCPJRQ128F4291F67> The Dirtball  -  Here We Go (feat. Daddy X and Big B)  !=  SubNoize Souljaz  -  Here We Go Again (Big B_ Dirtball & Daddy X)
+1110d1038
+< ERROR: <SOJJVEZ12A67ADA4EA TRCTIRC128E07950C3> Bad Boys 2  -  Why (Da Band) (Amended Version)  !=  Bad Boy's Da Band  -  Why (Album Version)
+1119d1046
+< ERROR: <SOYEQVI12A8C13605B TRCUXVS128F931A3B9> Gaetano Donizetti  -  Donizetti: Belisario: Ti conforta...  !=  Leyla Gencer_ Bruno Sebastian_ Teatro La Fenice Orchestra_ Gianandrea Gavazzeni  -  Belisario: Part I - The Triumph_ "Ti conforta" (Eutropio_ Antonina)
+1149d1075
+< ERROR: <SOGIZQZ12A8C1377D6 TRCJABC128F4264388> Academy of St. Martin in the Fields  -  Minuet from String Quintet in E Op. 13 No. 5  !=  Academy/Marriner  -  Minuet (String Quintet In E Major_ Op 13 No 5)
+1164d1089
+< ERROR: <SOAUPXB12AB0188EBF TRCSJLY12903CA2422> Luxemburg Radio Symphony Orchestra  -  Suite Bergamasque, L 75: III. Clair de lune (arranged for Oboe and Harp)  !=  Claude Debussy  -  Suite Bergamasque (arr. For Harp And Oboe): Claire De Lune
+1181d1105
+< ERROR: <SOPWAEB12AC468D0CF TRCOCLH12903D0CE02> Wu-tang  -  Clap 2010 feat. Raekwon, Ghostface, Method Man, U-God (Exclusive Mix)  !=  Wu-Tang Clan  -  Clap 2010 feat. Raekwon_ Ghostface_ Method Man_ U-God
+1192d1115
+< ERROR: <SOZKLTT12A8AE48B22 TRCXKBA128F4240B84> Bad Boys 2  -  Shake Ya Tailfeather - Nelly, P. Diddy, Murphy Lee   Amended Version  !=  P. Diddy  -  Shake Ya Tailfeather (Nelly_ P. Diddy_ Murphy Lee) (Amended Version)
+1207d1129
+< ERROR: <SOPLLYT12A8C14157B TRCYEXN128F4287F12> Antonín Dvořák  -  Serenade For Strings Op. 22 - 3rd Movement - Scherzo: Vivace  !=  Anton Dvorák  -  Serenade für Streichorchester E-Dur op. 22  - Scherzo
+1338d1259
+< ERROR: <SOLRYIY12AB0182A4C TRRPANN12903CAD469> Ensemble Baroque de Limoges  -  Trio en Ut Majeur, Op. 5, No. 2: IV. Andante  !=  Quatuor mosaïques  -  Trio en ut Majeur OPUS 5 N°2
+1343d1263
+< ERROR: <SOUORXQ12A67ADCAC8 TRRPJRO128EF346F76> H  -  H  !=  Holy National Victims  -  28 Headaches In A Row
+1346d1265
+< ERROR: <SOYJJHR12A8C1329DB TRRPXGN128F42490D3> Ameritz Karaoke Band  -  Karaoke - I'm In Love With You  !=  Karaoke - Ameritz  -  Im In Love With You (In The Style Of Cliff Richard)
+1351d1269
+< ERROR: <SOJVCCT12A8C139B35 TRRTNVH128F427F932> George Frideric Handel  -  By Slow Degress The Wrath Of God (Chorus: The Jews) - Handel: Belshazzar (Act I)  !=  Edition Monastery Maulbronn  -  Chorus(The Jews)-By slow degress the wrath of God
+1355d1272
+< ERROR: <SOATERX12A6D4FC558 TRRTYIK128F4252A78> Vienna Symphony Orchestra  -  Requiem, KV 626 - Confutatis  !=  Wiener Konzerthausorchester_ Wiener Sängerknaben  -  Wolfgang Amadeus Mozart: Requiem KV 626 - Confutatis
+1364d1280
+< ERROR: <SOIWBYQ12A8C14362D TRRULRK128F92D9883> Celia Cruz con La Sonora Matancera  -  La Milonga de España  !=  Celia Cruz Y Sonora Matancera  -  La Milonga De Espana - Original
+1390d1305
+< ERROR: <SOPQVLW12A6D4F8BF6 TRRSCVW128F4245485> Mainz Chamber Orchestra (Mainzer Kammerorchester)  -  Johann Sebastian Bach Tunes 1  !=  Johann Sebastian Bach  -  Brandenburgisches Konzert Nr.1 BWV  1046 - Allegro
+1411d1325
+< ERROR: <SOWMQXB12A81C232F7 TRRVDBQ128F4236BEC> Meet Me in St. Louis  -  Meet Me In St. Louis, Louis (Meet Me In St. Louis)  !=  Joan Carroll_ Harry Davenport_ Judy Garland And The M-G-M Studio Chorus  -  Meet Me In St. Louis_ Louis (LP Version)
+1416d1329
+< ERROR: <SOBWVWQ12A6D4FC562 TRRDZZP128F42276E6> Shubha Mudgal  -  Tarana  !=  Swar Utsav  -  Tarana-Shubha
+1428d1340
+< ERROR: <SOHCCRT12A8C1428E3 TRRXRZD128F92E7948> La Sonora Matancera  -  Navidad de Ayer (feat. Willy Rodríguez)  !=  Sonora Matancera Y Willy  -  Navidad De Ayer - Original
+1435d1346
+< ERROR: <SOSOIQQ12A8C132303 TRRXXWK128F426634D> 陶喆  -  愛 很簡單  !=  David Tao  -  Do I Do I
+1456d1366
+< ERROR: <SOFAQDP12A8C13C572 TRBMFMC128F4274F98> K  -  P  !=  Karramba  -  0700 Party Line (Eternal Frozen Mix)
+1472d1381
+< ERROR: <SOJUUEL12AB01810D9 TRBGLWH128F932AE10> Czech Philharmonic Chamber Orchestra  -  Roma Suite (From Fellini's Roma)  !=  Czech Philharmonic Orchestra  -  Fellini's Room (Roma Suite)
+1486d1394
+< ERROR: <SOJZHQO12AB0184E36 TRBHKVE12903CAAEB4> Vienna Symphony Orchestra  -  Requiem Mass in D Minor, K. 626: VIII. Lacrimosa  !=  Vienna Concert House Orchestra_ Wiener Sängerknaben_ Ferdinand Grossmann  -  Requiem Mass in D Minor_ K. 626: VIII. Lacrimosa dies illae
+1495d1402
+< ERROR: <SOCZAXJ12A67ADE9FC TRBCPSK128E0799444> Bad Boys  -  It's All About The Benjamins (Greatest Hits Version)  !=  P. Diddy feat. The Notorious B.I.G._ The Lox_ Lil' Kim  -  All About The Benjamins (Album Version)
+1523d1429
+< ERROR: <SOCFURQ12A8C13218C TRBFOTF12903CB95CA> Destiny's Child  -  Independent Women Part I  !=  DJ Ice  -  Independent Woman (As originally performed By Destiny's Child) (Instrumental Karaoke Version)
+1535d1440
+< ERROR: <SOPAILW12AB0185704 TRBQTRP128F9327C46> Country Christmas Crew  -  Jesu, Joy of Man's Desiring, BWV. 147  !=  The Santa Claus Ensemble  -  Jesu_ Joy of Man's Desiring_ BWV. 147 (Country Version)
+1537d1441
+< ERROR: <SOWNWRC12A8C13EA7C TRBQEJN128F428CC0B> A  -  B  !=  Agoraphobic Nosebleed  -  5 Band Genetic Equalizer 2
+1547d1450
+< ERROR: <SOQXAVE12A6701F445 TRBZANE128E078BDC6> Hank Williams, Jr.  -  Long Gone Lonesome Blues - Acoustic Version  !=  Your Cheatin' Heart: Orignial Motion Picture Soundtrack  -  Long Gone Lonesome Blues  (Previously Unissued Version)
+1549,1550d1451
+< ERROR: <SOFRQKB12AB01819EE TRBZJSJ128F9333B30> Kidz Bop  -  Thing  !=  Kidz Bop Kids  -  1 Thing
+< ERROR: <SOVZHWZ12A6D4FC1A3 TRBZDDE128F4216E02> Chali 2na  -  Funky 4 You (X-Clan feat. Chali 2na)  !=  X-Clan  -  Funky 4 U (feat. Chali 2na)
+1558d1458
+< ERROR: <SOQAFBD12AB0181066 TRBIZED128F932B5E3> L  -  B  !=  Left Alone  -  3 Bottles Of Wine
+1576d1475
+< ERROR: <SOWKNPX12A8C1339F1 TRBNBJL128F424ECB3> Bill & Gloria Gaither  -  America The Beautiful  !=  Larnelle Harris  -  America_ The Beautiful (Kennedy Center Homecoming Version)
+1585d1483
+< ERROR: <SONHNLP12AB01839BF TRBNVDU128F9315CA5> Defected In The House Ibiza 09  -  Dance Until We Die [Kenny Dope Remix]  !=  P'taah  -  Dance Until We Die (feat. Tiombe Lockhart) (Kenny Dope Remix)
+1595d1492
+< ERROR: <SORZYAH12AB01840C8 TRBPURL128F934914F> Ed Bruce  -  Rock Boppin' Baby - Original  !=  Edwin Bruce  -  Rock Boppin Baby
+1610d1506
+< ERROR: <SOZPOGF12A8C135F95 TRBUAQJ128F425F4FE> Sir Adrian Boult  -  Die Meistersinger von Nürnberg (1989 Digital Remaster): Vorspiel (Prelude), 1.Aufzug  !=  Adrian (Sir) Boult  -  Ouverture/Maitres Chanteurs De Nuremberg Remast
+1618d1513
+< ERROR: <SOEMJYY12AB018B45B TRBLWEN12903CEAFE2> London Philharmonic Orchestra  -  Appalachia: Variations on an Old Slave Song: I. Introduction  !=  Royal Philharmonic Orchestra_ Thomas Beecham  -  Appalachia (Variations of an Old Slave Song)
+1637d1531
+< ERROR: <SODJWTD12A8C137F7D TRBJREH128F426AEA0> Circa Survive  -  St Matthew Passion BWV244 (1995 Digital Remaster), PART 2: No. 36, Arie: Ach, nun ist mein Jesus hin! (Alt) mit Chor: Wo ist denn dein Freund hingegangen?  !=  Anton Dermota/Dietrich Fischer-Dieskau/Elisabeth Grümmer/Marga Höffgen/Otto Edelmann/Wiener Singakademie Chor/Wiener Sängerknaben/Wiener Philharmoniker/Wilhelm Furtwängler  -  St Matthew Passion BWV244 (1995 Digital Remaster)_ PART 2: No. 36_ Arie: Ach_ nun ist mein Jesus hin! (Alt) mit Chor: Wo ist denn dein Freund hingegangen?
+1644d1537
+< ERROR: <SOQKKTM12A8C1331F2 TRBSIKQ128F4266B4D> V  -  H  !=  Vivian Green  -  24 Hour Blue (Just One Of Those Days)
+1657,1658d1549
+< ERROR: <SOTGVXU12AB017D9E4 TRBVSAS128F92F39C1> Αντώνης Ρέμος  -  Ki Istera - Live  !=  Antonis Remos  -  Ki Istera
+< ERROR: <SOQHNSJ12AB0181211 TRBDMIP128F9335F1A> Magnatune Compilation  -  Edward Martin and Paul Berget: Losy Duets for 2 Lutes in a minor and F Major Courante  !=  Edward Martin and Paul Berget  -  Duets for 2 Lutes in a minor and F Major (Losy) - Courante
+1679,1680d1569
+< ERROR: <SOCHTYY12A58A7F4B0 TRBXFUB128F42B3F22> Sylvia Capova  -  Prelude Op. 28/15 In D Sharp Major Raindrop Prelude  !=  Maurizio Mastrini  -  Opera 28 n. 15: Preludio
+< ERROR: <SOLHDLL12A8C1417A4 TRBXULP128F4293864> DJ Cam  -  Climax  !=  Bouncer Crew  -  Climax Feat Med
+1687d1575
+< ERROR: <SONUSWC12AB0189559 TRBKWON12903CC4064> Dickie Goodman  -  Loving Earth Again (feat. Tiffany Goodman) (Ring Tone)  !=  Tiffany & Jon Goodman  -  Loving Earth Again (Father/Daughter Duet_ Environmental Song)
+1691d1578
+< ERROR: <SOAUAWF12A8C1380A7 TRBKLLA128F425A5FF> The Karaoke Channel  -  Ghost In This House [In the Style of Shenandoah] {Karaoke Lead Vocal Version}  !=  Sound Choice Karaoke  -  Ghost In This House - Karaoke
+1696d1582
+< ERROR: <SOKSNCJ12AB017E3AE TRBKXMQ128F92FDD68> Frederik die kleine Maus  -  Schlaf Kindlein schlaf  !=  Frederik  -  Schlaf Kindlein_ schlaf - Karaoke
+1698d1583
+< ERROR: <SOCMAZG12A8C13208A TRBYMLU128F4247BB4> Ameritz Karaoke Band  -  Karaoke - I Am…I Said  !=  Karaoke - Ameritz  -  I Am& I Said
+1701d1585
+< ERROR: <SOJTJGR12AC468603F TRBYFEJ12903CE9BC1> Laurent Michelotto  -  Destination Musette (En Duo Avec Maurice Larcange) (Valse)  !=  Maurice Larcange  -  Destination musette (Live)
+1722d1605
+< ERROR: <SOADLYF12A8C13EB93 TRFWCAR128F428A932> 諫山実生  -  Spica  !=  Mio Isayama  -  SPIKA
+1749,1750d1631
+< ERROR: <SORZGDM12A8C139599 TRFCCTD128F4262192> C  -  F  !=  Choking Victim  -  5 Finger Discount
+< ERROR: <SOUDJNV12A58A78F71 TRFCRVX128EF353B94> L  -  S  !=  Layzie Bone  -  2 Step (Featuring Thin C & DJ Dre Ghost)
+1752d1632
+< ERROR: <SOETSVD12A6D4F8BFD TRFCZGC128F930D058> Haenssler  -  Violin Concerto in E Minor Op. 64: 2. Satz (Andante  !=  Academy Of St Martin In The Fields  -  Concerto pour violon et orchestre en Mi Mineur_ Op. 64: II. Andante
+1754,1755d1633
+< ERROR: <SOGFKIF12AB018848E TRFCLIK12903C99A5D> The Cool Kids  -  Los, steh auf (Remix)  !=  Cool Kids - Laura Zita  -  Los_ steh auf
+< ERROR: <SOCNZUC12A8C13D47B TRFCSFV128F4287B7C> L  -  h  !=  Lifesavas  -  5th Horseman
+1758d1635
+< ERROR: <SOQEPTH12A8C13F398 TRFRRFW128F4284283> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation XII
+1771d1647
+< ERROR: <SOAMLZF12A8AE48A13 TRFBEIA128F423FA6D> E  -  L  !=  Edoardo Catemario  -  Studio II - Fuga (From "6 Sonate Per Cembalo Divise In Studi E Divertimenti"_ Napoli 1732)
+1800d1675
+< ERROR: <SORNMZA12A6D4FC363 TRFZLDP128F42236CA> Iva Bittova /Vladimir Vaclavek  -  Zeleny Vinecek  !=  V/A Carohrani  -  Iva Bittová  Zelený vínecek
+1816d1690
+< ERROR: <SOYPCTS12A6D4FB4D3 TRFIYTK128F422BC2B> E  -  2  !=  Eric Dolphy  -  245
+1826d1699
+< ERROR: <SOLFVOO12A8C13402B TRFAVRX128F424D7A3> Ludwig van Beethoven  -   12 minuets for orchestra,woo 7-no.10 in eb  !=  Bayerische Kammerphilharmonie / Karl Anton Rickenbacher  -  No. 10
+1844d1716
+< ERROR: <SONPTDU12AC4686D34 TRFPOUU12903CFC648> Polyphème  -  Polaris - Control (Polypheme Rmx)  !=  Polaris  -  Control
+1889d1760
+< ERROR: <SOXSMBW12AB0180A46 TRFJMER128F9307520> The Karaoke Channel  -  The Sun Always Shines On T.V. [In the Style of A-HA] {Karaoke Lead Vocal Version}  !=  The Pop Hit Crew  -  The Sun Always Shines On TV
+1947d1817
+< ERROR: <SOAZCVM12A8C135655 TRFYPBU128F42509CC> Karaoke  -  Cornflake Girl [In the Style of "Tori Amos"] {Karaoke Version}  !=  Sound Choice Karaoke  -  Cornflake Girl - Karaoke
+1955d1824
+< ERROR: <SOBIETN12AB018FC14 TRQMGED12903CDEFD1> Sandra de Sá  -  Sozinha - Live  !=  Sandra Sá  -  Sozinha
+2008d1876
+< ERROR: <SOFCBUT12AB0184324 TRQRKRG12903C9F6C8> Louis Armstrong  -  Blue Yode Nº 9  !=  Jimmy Rodgers  -  Blue Yodel No. 9
+2010d1877
+< ERROR: <SOKTQZG12AB017DA1F TRQBAMU128F92F39D1> Αντώνης Ρέμος  -  Fegari - Live  !=  Antonis Remos  -  Fegari
+2014d1880
+< ERROR: <SOBJYCU12A8C133427 TRQBPOA12903CB2F5B> Donald Johanos  -  Symphony in C major: II. Adagio  !=  French National Radio Orchestra_ Pierre Carbidier  -  Symphony No. 1: Adagio
+2048d1913
+< ERROR: <SOABPNT12A8C1387F7 TRQZOEW128F425A681> The Karaoke Channel  -  If Only For One Night [In the Style of Luther Vandross] {Karaoke Version}  !=  Sound Choice Karaoke  -  If Only For One Night - Karaoke
+2054d1918
+< ERROR: <SOPIUDW12A6D4FA08C TRQINZC128F421E50A> Andreas Ammer & F.M. Einheit  -  Kaiser Wilhelm Overdrive: I. Akt, Sprechmaschine  !=  Ammer Einheit  -  I. Akt_ Sprechmaschine
+2059d1922
+< ERROR: <SOZCPXA12A58A7DCB7 TRQISWZ128F9305BC3> Cardio Workout Crew  -  Beautiful, Dirty, Rich (Made Famous by Lady GaGa)  !=  Girl Pop Divas  -  Beautiful_ Dirty_ Rich  (as made famous by Lady Gaga)
+2061d1923
+< ERROR: <SODTMJF12AB018584B TRQIOPX12903CE1716> Sarah Ainsworth  -  Scheherazade: The Young Prince And The Young Princess  !=  Radio Symphony Orchestra Ljubljana  -  Scheherazade_ Symphonic Suite after 1001 Nights_ Op. 35: The Young Prince and Princess (Andantino Qu
+2067d1928
+< ERROR: <SOEPHPZ12A58A81A43 TRQAHJS12903CFF394> New Zealand Symphony Orchestra  -  Valse triste, Op. 44, No. 1: Kuolema (Death), Incidental music, Op. 44 (revised version): No. 1. Val  !=  Pietari Inkinen  -  Valse triste_ Op. 44_ No. 1: Kuolema (Death)_ Incidental music_ Op. 44 (revised version): No. 1. Val
+2081d1941
+< ERROR: <SOBZFCI12AB0181E5C TRQNCFE128F93472E4> José Alfredo Jimenez Con Mariachi Vargas De Tecalitlan  -  La Enorme Distancia  !=  José Alfredo Jimenez;Mariachi Vargas De Tecalitlan  -  El Cantinero
+2132d1991
+< ERROR: <SOCRNXK12AB017D0D7 TRQELRH128F92F39BF> Αντώνης Ρέμος  -  Antio - Live  !=  Antonis Remos  -  Antio
+2141d1999
+< ERROR: <SOFYWQR12AF729FF00 TRQJKGD128F9342299> La Arrolladora Banda El Limón  -  Contrabando Perdido  !=  Arrolladora Banda El Limon De Rene Camacho  -  El Chuma
+2147d2004
+< ERROR: <SOAYINF12AB01843A7 TRQSUTB128F931CCF4> Nicole C. Mullen  -  Merry Christmas, Baby  !=  Nicole Mullen  -  Merry Christmas_ Baby - Performance track w/o background vocals
+2182d2038
+< ERROR: <SOYSNXN12A670204EB TRQKZKJ128E07852B6> Nicole C. Mullen  -  Blowin' Kisses/Love Divine  !=  Nicole Mullen  -  Blowin Kisses (LP Version)
+2187,2188d2042
+< ERROR: <SOKLLGW12AB0180CEC TRQKYIQ128F9304B05> Ludwig van Beethoven  -   schAPne minka, ich muss scheiden  !=  Ruby Philogene / Sir Thomas Allen / Krysia Osostowicz / Ursula Smith / Malcolm Martineau  -  16. Schöne Minka_ ich muß scheiden
+< ERROR: <SOOYXGB12A8C131625 TRQYRVR128F9313B9E> Antonio Vivaldi  -  Concerto No. 10 in B Minor RV 580 for Violins: Allegro  !=  The London Fox Orchestra  -  Concerto No. 10 In B Minor for 4 Violins: Allegro
+2207d2060
+< ERROR: <SONZUXJ12A8C1414C7 TRZGRAJ128F429C862> L  -  t  !=  LMNO  -  1st Things First
+2216d2068
+< ERROR: <SOEKKBJ12A8C13FF87 TRZGYRE128F4287ECF> Royal Philharmonic Orchestra London  -  Offenbach Tales of Hoffmann: Barcarole  !=  Jaques Offenbach  -  Hoffmanns Erzählungen / Hoffmann Tales Bacarole
+2227,2228d2078
+< ERROR: <SOTXHHE12A8C136063 TRZHPCK128F931A3BA> Gaetano Donizetti  -  Donizetti: Belisario: O desio de la vendetta...  !=  Leyla Gencer_ Bruno Sebastian_ Teatro La Fenice Orchestra_ Gianandrea Gavazzeni  -  Belisario: Part I - The Triumph_ "O desio della vendetta" (Antonina_ Eutropio)
+< ERROR: <SOESZIM12A6D4F91BD TRZHUWG128F148F880> Expérience  -  Handel : Suite in F major HWV348, 'Water Music' : VI Menuet  !=  Jean-François Paillard  -  Suite in F major HWV348_ 'Water Music' : VI Menuet
+2245d2094
+< ERROR: <SONZKKL12A8C13E094 TRZCEWP12903CAA814> City of Prague Philharmonic Orchestra  -  The Twilight Zone  !=  Jerry Goldsmith  -  TWILIGHT ZONE: THE MOVIE
+2268d2116
+< ERROR: <SOZSHTN12A8C134252 TRZFZMD128F42712F7> Camerata Singers  -  I.  Psalm 108, verse 2 - Psalm 100, entire from Chichester Psalms, for Chorus and Orchestra  !=  Leonard Bernstein  -  I.  Psalm 108_ verse 2 - Psalm 100_ entire from Chichester Psalms_ for Chorus and Orchestra
+2270d2117
+< ERROR: <SOIGIET12A58A7EC38 TRZFPNO12903D0D5EA> Soundtrack & Theme Orchestra  -  Theme From the Elephant Man  !=  Piano Magic  -  The Elephant Man Theme
+2311d2157
+< ERROR: <SOVCTEP12A8C13FC0F TRZNJOI128F42B0BDD> M  -  G  !=  Mystical Sun  -  7 Generations
+2348d2193
+< ERROR: <SODAELD12A6D4FA8CA TRZLSUF128F424571D> The Ringtones  -  Camille Saint-Saens Tunes 1  !=  Camille Saint-Saëns  -  Karneval der Tiere - Intruduction et marche royal de lion / Intruduction And Royal March Of The Lion
+2354d2198
+< ERROR: <SOGDVAB12AB017E0EC TRZEZQQ128F92FD726> Les Choeurs de l'Armée Rouge  -  Douze Brigands  !=  The Red Army Choir  -  The Legend Of Twelve Robbers
+2358d2201
+< ERROR: <SODMZZV12AAF3B21A6 TRZESSS128F92E3ED8> Markus Schulz  -  Contrasts - Original Mix  !=  Sied van Riel & Claudia Cazacu  -  Contrasts
+2387d2229
+< ERROR: <SODWHKT12AB017C835 TRZVORI128F92FDD4E> Frederik die kleine Maus  -  Hoppe, hoppe Reiter (original)  !=  Frederik  -  Hoppe_ hoppe Reiter
+2407d2248
+< ERROR: <SOFFTPB12AC468D462 TRZOTJR12903D099C1> Блестящие  -  Ei, allo  !=  Blestyaschie  -  Ei_ allo
+2413d2253
+< ERROR: <SORUNVK12A8C13C28A TRZXNLO128F427B354> Sergei Rachmaninoff  -  Mazurka, Op. 63, No. 3 in C-Sharp Minor  !=  Sergey Rachmaninov  -  Mazurka Op. 68 No. 3 in C Sharp Minor
+2431d2270
+< ERROR: <SOSCYUX12A8C13FFBF TRZYSUO128F4287EFC> Antonín Dvořák  -  Symphonie Nr.9 „Aus der Neuen Welt“ - Adagio, Allegro molto  !=  Anton Dvorák  -  Symphonie Nr.9 Aus der Neuen Welt - Adagio_ Allegro molto
+2433d2271
+< ERROR: <SOFEGLQ12A8151CE03 TRZYYZG128F424EBE0> 方力申  -  認命  !=  Alex Fong  -  Ren Ming
+2440d2277
+< ERROR: <SOFUWSQ12AB0186117 TRIWBFW12903CB27B1> 影山ヒロノブ  -  Dragon Ball Densetsu (DRAGON BALL Insert Song)  !=  Kageyama Hironobu  -  Cha-La Head-Cha-La (DJ Dr.Knob Remix/DRAGON BALL Z Opening Theme)
+2448d2284
+< ERROR: <SOJXVRZ12A8C13A030 TRIWORV128F427BAB5> 諫山実生  -  月影流星  !=  Mio Isayama  -  Tsukikage Ryusei
+2454d2289
+< ERROR: <SOYQMOO12AB017BE97 TRIGAUC12903CDEA44> Fazıl Say  -  Violin Concerto - "1001 Nights In the Harem": II. Allegro Assai  !=  Patricia Kopatchinskaja  -  Violin concerto '1001 nights in the harem' -
+2456d2290
+< ERROR: <SOEWOGX12AB0183F1A TRIGVBF128F92F34C3> 李克勤  -  Fei Hua - Live  !=  Hacken Lee  -  Fei Hua
+2481d2314
+< ERROR: <SOGJCFN12A8C1400C6 TRIRADW128F92E1F70> Tupac Peralta  -  Some Bomb Azz (Pussy)  !=  Tupac  -  Some Bomb A** (P***y)
+2488d2320
+< ERROR: <SONANGM12AC468D21E TRIRYCG12903D0D8B9> Varios  -  Y a Dios con fe yo le pido  !=  Manuel Vallejo  -  Y a Dios con fé le pido
+2491d2322
+< ERROR: <SOCBJHM12A8C133000 TRIBRZJ128F4265F6A> Khaled  -  Biya Dik El Mor (Rumors)  !=  Cheb Khaled & Cheba Zahouania  -  Rumors
+2527d2357
+< ERROR: <SOMFHFX12A6BD4C155 TRIIOYO128EF349C0B> The Great Redneck Hope  -  Pssst! Hey, The Lord Is Awesome. Pass It On.  !=  Solid Pr Presents  -  The Great Redneck Hope Pssst! Hey_ the Lord is awesome_ pass it on
+2574d2403
+< ERROR: <SOABBYY12A58A7BACC TRIUKFG128F422D8B3> Dmitri Shostakovich  -  Prelude and Fugue No. 16 in B-Flat Minor (From Preludes and Fugues, Op. 87)  !=  Keith Jarrett  -  XVI B Flat Minor [24 Preludes and Fugues op. 87] (Dimitri Shostakovich)
+2576d2404
+< ERROR: <SOQXSQM12A8C13737A TRIUYMM128F4262A93> Sir Neville Marriner/Academy of St Martin-in-the-Fields  -  Symphony No. 39 in E flat major, K543: Third movement: Menuetto (Allegretto) & Trio  !=  Sir N Marriner/ Academy Of St.Martin  -  Sinfonie Nr.39 Es-Dur Kv 543
+2594d2421
+< ERROR: <SOMYEUB12A67ADD843 TRIESBV128F931BC05> Leif Ove Andsnes  -  Piano Sonata No. 20 in A major D.959: III.     Scherzo (Allegro vivace) & Trio (Un poco più lento)  !=  Jie Chen  -  Schubert  Sonata in A major_ D. 959
+2605d2431
+< ERROR: <SOLXMET12A8C130DF1 TRIJUJN128F4246C7E> M  -  1  !=  Misfits  -  1_000_000 Years B.C. (Album Version)
+2608d2433
+< ERROR: <SODDMXI12A8C13DE8F TRIJJCZ12903CC3206> Hungarian State Opera Orchestra  -  Sanctus  !=  Ensemble Vocal Michel Piquemal_Orchestre De La Cité_Michel Piquemal  -  Requiem op. 9 (Version de 1961): Sanctus
+2627d2451
+< ERROR: <SOONAFJ12AB0180FE9 TRIVDQO128F931D030> Massage Therapy Music  -  Gnossieines N.4  !=  Dr. Relax  -  E.Satie  Gnossiennes 4
+2633d2456
+< ERROR: <SOFKTPZ12AB01897FC TRIDKVT12903CD7752> Sergio Tiempo  -  Three Andalusian Dances: III. Gracia (El Vito)  !=  Sergio Daniel Tiempo  -  Andalusische Dance - Gracia (El Vito)
+2640d2462
+< ERROR: <SOOMKME12A8C13A6FC TRIOXND128F427D846> A  -  b  !=  Assembly of Dust  -  9lb Hammer (Traditional)
+2642d2463
+< ERROR: <SOCBKAG12A8AE462A6 TRIXWEH128F425B751> Merek Denemark  -  Piano Trio in B flat major Op. 11: III.     Allegretto  !=  Martha Argerich  -  BEETHOVEN: TRIO NO. 4 IN B FLAT FOR PIANO_ CLARINET AND CELLOP_ OP. 11: III. TEMA CON VARAZIONI
+2645d2465
+< ERROR: <SOIWMSK12A8C13DAAE TRIXZHG128F42929F8> Duplo Remote  -  UG  !=  Duplo_ The  -  1991 UG
+2651d2470
+< ERROR: <SOKGMOX12A8C133DFB TRIKRKG128F4265ACF> Herb Alpert & The Tijuana Brass  -  Love Potion #9  !=  Herb Alpert's Tijuana Brass  -  Love Potion No. 9
+2658d2476
+< ERROR: <SOWTEKG12AB0187965 TRIKORN128F9331BB9> Raulín Rodríguez  -  Ay Hombe  !=  Rualin Rodriguez  -  Ay hombre
+2666d2483
+< ERROR: <SODLFSU12A8C145171 TRIYIEY128F92D566E> Hip Hop Legends  -  Praise My DJ's (feat. Run & Justine Simmons)  !=  Rev Run  -  My Funny Valentine (Praise My Dj's)
+2698d2514
+< ERROR: <SOLQLLD12AB01895A3 TRAHTNB12903CCDCCE> Karel Roessingh  -  Prelude, Opus 28, No. 4  !=  Bracken  -  Prelude_ Opus 28_ No. 4 - Chopin
+2711d2526
+< ERROR: <SODIELZ12A8C137317 TRACUJD128F427314E> Apollo Four Forty  -   2, 3, 4  !=  Apollo 440  -  1_ 2_ 3_ 4
+2724d2538
+< ERROR: <SOGXLTR12A8C135E22 TRABRRQ128F42642BA> Jascha Heifetz  -  Violin Concerto, Op. 47 in D minor/Adagio di molto  !=  W Gibson  -  Adagio Di Molto (Violin Concerto In D Minor Op 47_
+2726d2539
+< ERROR: <SOXXWCZ12AB017D07C TRABQRQ128F92F39A6> Αντώνης Ρέμος  -  To Agalma - Live  !=  Antonis Remos  -  To Agalma
+2737d2549
+< ERROR: <SOVHFTL12AB018797C TRAFJQT12903CAA19E> Γιώργος Τσαλίκης  -  Apotoma - Live  !=  Giorgos Tsalikis  -  Apotoma
+2741d2552
+< ERROR: <SOQBAMF12A58A80B7E TRAFYSO128F4284276> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Aria
+2796d2606
+< ERROR: <SOPTTLQ12A58A7B12B TRAURRO128F1489B2C> P  -  H  !=  Pennywise  -  6TH Avenue Nightmare
+2803d2612
+< ERROR: <SOISNKR12A8C139DFA TRAUKQW128F426D339> Patricia Petibon  -  Trois No`ls Québécois: Gabriel  !=  Catherine King/Matthew Schwinghammer/The American Boychoir  -  Trois Noëls québècois (trad): Gabriel
+2811,2812d2619
+< ERROR: <SOEVIQU12A8C134A62 TRALNNE128F4264375> Academy of St. Martin in the Fields  -  Andante cantabile (from String Quartet No.1 in D Op. 11) (arr. Marriner)  !=  Academy/Marriner  -  Andante Cantabile (String Quartet No 1 In D Major
+< ERROR: <SONXFET12A8C139EAF TRALPNW128F932AE30> Czech Philharmonic Chamber Orchestra  -  Crossing The Missouri (From The Missouri Breaks)  !=  Czech Philharmonic Orchestra  -  The Missouri Breaks (Crossing the Missouri)
+2828d2634
+< ERROR: <SOLAPZK12AAF3B3008 TRAJAUK128F92DD6E8> Ben Folds Five  -  Army - Live Album Version  !=  Ben Folds  -  Army
+2855d2660
+< ERROR: <SOLYXDX12A6D4FC1A5 TRAVFBM128F426379B> Ludwig van Beethoven  -  Sonata F Minor No.23 Op.57 "Appassionata": Allegro assai  !=  Daniel Chorzempa  -  Allegro Assai (Piano Sonata No 23 In F Minor Op 57
+2861d2665
+< ERROR: <SOYZYDQ12A8C141FE4 TRAVDNS128F92F7B7F> Classical Ringtones  -  Suite für Orchester, Nr. 3, D-Dur, BWV 1068: Air  !=  Royal Philharmonic Orchestra London_ Frank Shipway  -  Suite für Orchester_ Nr. 3_ D-Dur_ BWV 1068: Air
+2865d2668
+< ERROR: <SOMTWZO12AB017C845 TRADASY128F92FDD54> Frederik die kleine Maus  -  Dornröschen war ein schönes Kind (Instrumentalversion)  !=  Frederik  -  Dornröschen war ein schönes Kind - Karaoke
+2873,2874d2675
+< ERROR: <SOBMHJW12AC4686BAF TRAOCIW12903CEA94F> R  -  T  !=  RBL Posse  -  1 Time For My homies
+< ERROR: <SOMGIWL12A8C132D73 TRAOBSS128F426ED3E> Betty Buckley  -  He Plays the Violin (From "1776")  !=  William Daniels;David Vosburgh;Henry Le Clair;Eddie Sauter  -  1776/He Plays the Violin
+2888d2688
+< ERROR: <SOWPEQS12A6D4F8B84 TRAXVSG128F1454DE8> Graham Clark  -  Busoni : Die Brautwahl : Act 2 "Halt, Edmund, halt!" [Leonhard, Kommissionsrat, Thusman, Edmund, Albertine]  !=  Daniel Barenboim  -  Busoni : Die Brautwahl : Act 2 "Halt_ Edmund_ halt!" [Leonhard_ Kommissionsrat_ Thusman_ Edmund_ Albertine]
+2890d2689
+< ERROR: <SODDKVO12A8C14153F TRAXKVG128F4287EC6> Peter Schmalfuss  -  Preludes, No. 4 in E-Minor, op. 28  !=  Frederic Chopin  -  Prélude e-Moll / Prelude in E minor op.28/4
+2911d2709
+< ERROR: <SOMVKIS12AB018155B TRNWWFQ128F92F3553> 陳奕迅  -  1874 - Live  !=  Eason Chan  -  1874
+2940d2737
+< ERROR: <SOPPZGB12A8C13371F TRNCWLD128F4242E2B> Lil' Robb  -  Lil Robb's Ol' Skool  !=  Lil Rob  -  Old School
+2945,2946d2741
+< ERROR: <SOZLKKM12AB018044E TRNCUCK128F9338804> Future Hit Makers  -  Pretty Please (Love Me) (as made famous by Estelle feat. Cee-Lo)  !=  Hip Hop Hitmakers  -  Pretty Please (as made famous by Estelle)
+< ERROR: <SOYFNOZ12AB0189EC1 TRNCJCL12903C9ADC2> Giano  -  WJSD  !=  Giano aka Ian Lujan  -  House Of Brass
+2953d2747
+< ERROR: <SONCJGQ12AB0180641 TRNRIKW128F92E8EE2> London Festival Orchestra  -  Mozart: Piano Concerto No. 26 in D, K. 537, "Coronation"  !=  St. Martin's Orchestra  -  Mozart: Piano Concerto No. 26 in D_ K. 537_ "Coronation"-Larghetto
+2964d2757
+< ERROR: <SOUQVCF12A67AE1DBD TRNBOBC128EF342513> Carmen Miranda  -  Cantores de Radio  !=  Carmen & Aurora Miranda  -  Cantores Do Radio (1995 Digital Remaster)
+2991d2783
+< ERROR: <SOCXOHR12A6D4FD008 TRNZKAY128F424D0A5> London Festival Orchestra  -  Spring (Concerto # 1 In E Major, Rv 269)  !=  The Vivaldi Philharmonic Orchestra  -  Spring (Concerto # 1 In E Major_ Rv 269)/ Allegro/Largo/Allegro
+3006d2797
+< ERROR: <SOOMJEF12A8C139E09 TRNASAI128F426D33C> Patricia Petibon  -  Trois No`ls Québécois: Les Bergers de Bethléem  !=  Catherine King/Matthew Schwinghammer/The American Boychoir  -  Trois Noëls québècois (trad): Le bergers à Bethléem
+3010d2800
+< ERROR: <SOHOTWU12A8AE4600F TRNNIKV128F422CFD9> Bilal  -  Risqui omri  !=  Cheb Bilal  -  Maandi Zhar
+3040d2829
+< ERROR: <SOHCTES12A8C140471 TRNLDNW128F4290E28> Elefant  -  Visa mig ditt leende  !=  Elephant  -  Put a smile on your face
+3071d2859
+< ERROR: <SOZEZLY12A8C13842B TRNSWPP128F426115F> Audioscape  -  I Can Feel It (Lovin Me) - Audioscape Album Mix  !=  Rachel Loy  -  I Can Feel It (Lovin Me) Audioscape Vocal Mix
+3094d2881
+< ERROR: <SORTIQT12AB017E4DD TRNVNYA128F9304A28> Ludwig van Beethoven  -   ann murray, thomas allen - 17. in vain to this desert my fate i deplore  !=  Ann Murray / Sir Thomas Allen / Elizabeth Layton / Ursula Smith / Malcolm Martineau  -  No.17 In vain to this desert (Mrs. Grant/R. Burns)
+3135d2921
+< ERROR: <SOJQFSR12AB0187E52 TRNYWJU12903CE2E06> Josipa Lisac  -  Ležaj od suza (original)  !=  Lisac Josipa  -  Le~aj od suza
+3154d2939
+< ERROR: <SOALVJW12A6D4F9A30 TRPWFCL128F1473353> Mendelssohn Edition  -  A Midsummer Night's Dream Op.61 : Act 4 "Nun, toller Geist... Sei, als wäre nichts geschehn!"  !=  Kurt Masur  -  A Midsummer Night's Dream Op.61 : Act 4 "Nun_ toller Geist... Sei_ als wäre nichts geschehn!
+3156,3157d2940
+< ERROR: <SOBYPAC12A6D4FAD5B TRPWPRS128F4245472> Camerata Academica  -  Camille Saint-Saëns - Valse-Caprice for Piano And Strings: Op.75: Wedding Cake  !=  Camille Saint-Saëns  -  Der Hochzeitskuchen - Wedding Cake
+< ERROR: <SOCUIOB12A8C138357 TRPWTNJ128F4270208> Ameritz Karaoke Band  -  Express Yourself (In The Style Of Madonna)  !=  Various Artists: Karaoke - Ameritz  -  Karaoke - Express Yourself
+3171d2953
+< ERROR: <SOIVXED12AB01897A5 TRPHHTM12903CD7734> Sergio Tiempo  -  From Jeux d'enfants (Children's Games), 12 Miniatures for Piano Duet, Op. 22: VI. Trompette et Tambour (Trumpet and Tambourin)  !=  Sergio Daniel Tiempo  -  From Jeux d'enfants_ Op. 22: Trompette et Tambour No. 6
+3194d2975
+< ERROR: <SOKALAD12AB0186126 TRPREBB12903CB27B7> 高橋広樹  -  Maka Fushigi Adventure! (DJ Dr.Knob Remix/DRAGON BALL Opening Theme)  !=  Kageyama Hironobu  -  Cha-La Head-Cha-La (2005 Version Instrumental/DRAGON BALL Z Opening Theme)
+3198d2978
+< ERROR: <SOBFSRY12A81C2119A TRPRXCA128F423EF7C> T  -  P  !=  The Rogers Sisters  -  45 Prayers (Japanese)
+3226d3005
+< ERROR: <SOOWRLA12AC9075B51 TRPQUED12903D02177> Hans Swarowsky  -  Die Walkure: "Winterstürme Wichen Dem Wonnemond"  !=  Bamberg Symphony Orchestra  -  The Valkyrie_ WWV 86B: Winterstürme wichen dem Wonnemond (attacca)
+3230d3008
+< ERROR: <SOVHRUP12A67FFB382 TRPQYVL128EF342D5A> Big Red  -  Kill, Kill, Kill Feat. Dj Vadim  !=  DJ Vadim  -  Kill Kill Kill feat. Big Red and Katherin DeBoer
+3236d3013
+< ERROR: <SOQCZVI12A8C1383DB TRPIFUH12903CAE82F> Hollywood Studio Orchestra  -  Once Upon A Time In The West  !=  Wildlife  -  Once Upon a Time in the Wild West
+3240d3016
+< ERROR: <SOKYQUH12A58A79579 TRPIOWN128F4228E02> Nils Petter Molvær  -  Tlon  !=  Nils Petter Molvaer_ Eivind Aarset_ Morten Molster_ Roger Ludvigsen_ Rune Arnesen_ Ulf W.O. Holand_  -  Tløn
+3243d3018
+< ERROR: <SOGKKAH12A8C13FFD4 TRPAGVV128F4287F0B> Antonín Dvořák  -  Serenade For Strings Op. 22 - 1st Movement - Moderato  !=  Anton Dvorák  -  Serenade für Streichorchester E-Dur op. 22 - Moderato
+3249d3023
+< ERROR: <SOCRYSY12A58A7A390 TRPAXXQ128F428428F> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation XXIII
+3272d3045
+< ERROR: <SOHIZRW12A58A7BFDF TRPTIBF128F930D586> Paul P. Fenech  -  Rockn N Roll  !=  P.Paul Fenech  -  Rock N Roll (4 Vs 1 Mix)
+3286d3058
+< ERROR: <SOGPXSL12AB018CCF9 TRPUVYJ12903CE4E7A> Orquesta Del Festival Mozart & Franz Frankel  -  Requiem, KV 626 - Agnus Dei  !=  Vienna Symphony Orchestra  -  Requiem Mass in D Minor_ K. 626: XIII. Agnus Dei
+3300d3071
+< ERROR: <SOGZVOH12A58A7A467 TRPEGNO128F9301D78> Synth Pop Future Stars  -  A Question of Lust  !=  Electro All-Stars  -  Question Of Lust_A (as made famous by Depeche Mode)
+3319,3320d3089
+< ERROR: <SOMFTBY12AB018570F TRPSZZH12903CC77BE> Twinkle Twinkle Little Rock Star  -  Sitting, Waiting, Wishing  !=  Yoga Pop Ups  -  Sitting_ Waiting_ Wishing (Made Famous By Jack Johnson)
+< ERROR: <SOEALTZ12A8C13902F TRPSZAE128F4254E0E> Hitman Sammy Sam  -  Ridin Wit Some Killaz  !=  Sammy Sam  -  Ridin Wit Some Killas (LP)
+3333,3334d3101
+< ERROR: <SOHJKHO12A6D4F88A2 TRPVFVM128F148A1A1> F  -  5  !=  Fastbacks  -  5 5 5 Part Two
+< ERROR: <SOEZATJ12A8C141C2A TRPVNGW128F92F7AA1> Philharmonia Slavonica  -  String Quartet No.1 in D Major, op. 11: IV. Finale - Allegro giusto  !=  Maggini String Quartet  -  Streichquartett Nr. 1_ D-Dur_ op. 11: IV. Finale: Allegro giusto
+3353d3119
+< ERROR: <SOUSUXE12AB0187977 TRPOCRO12903CAA19C> Γιώργος Τσαλίκης  -  Palamakia - Live  !=  Giorgos Tsalikis  -  Palamakia
+3407d3172
+< ERROR: <SOBWGGL12A8BED748D TRTWRPT128F4260230> The Classic Orchestra  -  Die Zauberflöte : Dies Bildnis ist bezaubernd schön  !=  Anton Dermota/Wiener Philharmoniker/Herbert von Karajan  -  Die Zauberflöte (1999 Digital Remaster)_ Act One: Dies Bildnis ist bezaubernd schön (Tamino)
+3421d3185
+< ERROR: <SOJFGHO12AC9073050 TRTHGXI12903D020D9> Neil Wright  -  I Yi Yi Yi Yi (I Like You Very Much)  !=  Carmen Miranda  -  I_ Yi_ Yi_ Yi_ Yi (I Like You Very Much)
+3430d3193
+< ERROR: <SOMXUMY12AB0184DD1 TRTCMUY128F932B818> Schuch & Darlington & Lonquich & Hamelin & Sloane  -  Piano Concerto No 5 in F op. 103 -: Allegro animato (1)  !=  Marc-André Hamelin & Steven Sloane & Bochumer Sinfoniker  -  Saint-Saens_ Camille: Piano Concerto No 5 in F op. 103 - Allegro animato (1)
+3449d3211
+< ERROR: <SOKQYVP12A8C13C51D TRTBAWB128F42A0B4E> 蔡旻佑  -  Ren  !=  Evan Yo  -  2 Ren
+3458d3219
+< ERROR: <SOQEQIO12AB017C810 TRTFTJP128F92FDD45> Frederik die kleine Maus  -  Hopp,Hopp,Hopp (original)  !=  Frederik  -  Hopp_ Hopp_ Hopp
+3472d3232
+< ERROR: <SOHIZYR12A58A79526 TRTZKOV128F931E1F1> Israel Philharmonic Orchestra  -  Summer: Adagio Presto (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Adagio
+3474d3233
+< ERROR: <SOXZPXO12A8C137872 TRTICQN128F425F99B> Alice Parker  -  The Barren Rocks of Aden, Highland Laddie, Mhairi's Wedding, The Black Bear  !=  Denny & Dunipace Pipes & Drums  -  The Barren Rocks of Aden_ Highland Laddie_ Mhairi's Wedding_ The Black Bear
+3491d3249
+< ERROR: <SOGSAKF12AB0184B85 TRTAJKT12903CA9E41> Royal Philharmonic Orchestra  -  Phantom Of The Opera - From "phantom Of The Opera (feat. Crouch End Festival Chorus)  !=  Lesley Garrett / Crouch End Festival Chorus / RPO / Bateman  -  PHANTOM OF THE OPERA - Phantom of the Opera
+3497d3254
+< ERROR: <SOCCOSA12AB0187C1A TRTNFVF12903CB52EA> Stéphane Pompougnac  -  Boarding - Doubleseat mix  !=  Orbient  -  Boarding
+3501d3257
+< ERROR: <SOWOUJT12A58A7D221 TRTNYDW12903CD774C> Sergio Tiempo  -  Three Andalusian Dances: II. Sentimiento (Sentimentality)  !=  Sergio Daniel Tiempo  -  Andalusische Dance - Sentimiento
+3518d3273
+< ERROR: <SODFZBB12A6D4FBF41 TRTTDMQ128F424353D> Let's Play Together  -  Amhrán Na Leabhar (Fonn Mall), Didtherumdoda, Bóthar An tSléibhe, Ríl An Dúna, Ríl Uí Cheallacháin (Ríleanna)  !=  Peter Brown (Píob Uilleann)  -  Amhrán Na Leabhar_ Didtherumdoda_ Bóthar An tSléibhe_ Ríl An Dúna_ Ríl Uí Cheallacháin
+3523d3277
+< ERROR: <SOSLVBV12AB0184461 TRTUROV128F932AF90> T  -  i  !=  The Insects  -  6 In the Clip_ 1 In the Chamber (feat. Qwel_ Robust_ Sandpeople)
+3531,3532d3284
+< ERROR: <SORTEGA12AB018979C TRTLHRT12903CD7731> Sergio Tiempo  -  From Jeux d'enfants (Children's Games), 12 Miniatures for Piano Duet, Op. 22: II. La Toupie (The Top)  !=  Sergio Daniel Tiempo  -  From Jeux d'enfants_ Op. 22: La Toupie No. 2
+< ERROR: <SOLBMIZ12A58A7CCB9 TRTLQTU128F4245467> The Ringtones  -  Georg Friedrich Händel Tunes  !=  Georg Friedrich Händel  -  Die Erfrischung - Aus der Feuerwerksmusik
+3547,3548d3298
+< ERROR: <SOPYLIC12AB01880AD TRTECNH12903CB81E1> Point Classics Artists  -  Concerto for Piano In A Minor Op. 16: Allegro Molto Moderato  !=  Radio Symphony Orchestra Ljubljana  -  Piano Concerto In A Minor_ Op. 16 Allegro Molto Moderato
+< ERROR: <SOZLGMF12AB0187957 TRTEQXP12903CAA192> Γιώργος Τσαλίκης  -  I Gorgona - Live  !=  Giorgos Tsalikis  -  I Gorgona
+3575d3324
+< ERROR: <SOXESHH12A8C13C254 TRTSFQM128F427B348> Sergei Rachmaninoff  -  Waltz, Op. 18 "Grande valse brillante" in E-Flat  !=  Sergey Rachmaninov  -  Waltz No. 1 Op. 18 "Grande Valse Brillante" in E Flat
+3617d3365
+< ERROR: <SOKGYTL12A8C1350F8 TRTXWRU128F427AC36> Eduard Erdmann  -  Piano sonata in G major, D. 894: Andante  !=  Arcadi Volodos  -  Sonata in G Major for Piano D. 894 (1826)/II. Andante
+3646d3393
+< ERROR: <SOTEIQB12A6702048D TRUWFXF128E0795D22> Seeed  -  Music Monks (The See(e)dy Monks) - International Version  !=  Seeed's Pharaoh Riddim Feat. General Degree  -  Miss Gorgeous
+3650d3396
+< ERROR: <SOCYRLH12A8C13F37D TRUWJGW128F428427B> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation V
+3694d3439
+< ERROR: <SOUGBYJ12A6D4F782D TRUFPXX128F145779F> The Royal Classic Orchestra  -  Denn wir haben hie keine bleibene Statt  !=  Herbert Von Karajan  -  Denn Wir Haben Hie ...Requiem Allemand Op45
+3700d3444
+< ERROR: <SOEIRQR12A6D4F6075 TRUQWJP128F1453367> Deborah Polaski  -  Elektra : "Allein! Weh, ganz allein" [Elektra]  !=  Daniel Barenboim  -  Strauss_ R. : Elektra "Allein! Weh_ ganz allein" [Elektra]
+3703d3446
+< ERROR: <SODLVSQ12A6701DE01 TRUQCDV128E078BDB9> Hank Williams, Jr.  -  Jambalaya  !=  Your Cheatin' Heart: Orignial Motion Picture Soundtrack  -  Jambalaya (On The Bayou) (LP Version)
+3707d3449
+< ERROR: <SOOYYUD12AB0184A19 TRUQDTR12903CB2ED9> 鄧麗欣  -  不愛不愛理  !=  Stephy Tang  -  Bu Ai Bu Ai Li
+3721d3462
+< ERROR: <SOFBDKN12AB017F10D TRUILHZ128F9304A02> Ludwig van Beethoven  -   john mark ainsley, christopher maltman - 2. sweet power of song!  !=  John Mark Ainsley / Christopher Maltman / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.2 Sweet power of song (J. Baillie)
+3726d3466
+< ERROR: <SOINAIA12AB018054A TRUAFCL128F92F709D> DJ Whoo Kid  -  Fire  !=  Llyod Banks  -  On Fire
+3730d3469
+< ERROR: <SOFHJHJ12AB0184557 TRUAYFC128F9320AA9> Radio Symphony Orchestra Ljubljana  -  Symphony No. 6 In B Minor, Op. 74 "Pathétique" - Allegro molto vivace  !=  Tchaikovsky  -  Symphony No6 In B Minor OP74 Allegro Molto Vivace
+3738d3476
+< ERROR: <SORQLNV12AB0188EB0 TRUNDUY12903CA241D> Rainer Kussmaul  -  The Four Seasons, Op. 8 - Concerto No. 2 in G Minor, RV 315, "Summer": II. Adagio - Presto - Adagio  !=  Antonio Vivaldi  -  The Four Seasons_ Summer_ Op. 8/2: 2nd Mvt: Adagio
+3751d3488
+< ERROR: <SOAKUFS12AB017ED23 TRUPYBG128F930242D> Olivier Messiaen  -  Les Corps Glorieux - Joie Et Clarté Des Corps Glorieux  !=  Timothy Byram-Wigfield  -  Les Corps Glorieux: VI. Joie et Clarté des Corps glorieux
+3765d3501
+< ERROR: <SOBMBMJ12AB0181FC0 TRUUIZZ128F9304A3F> Ludwig van Beethoven  -   toby spence - 13. 'tis sunshine at last  !=  Toby Spence / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.13 'Tis Sunshine at last (W. Smyth)
+3770d3505
+< ERROR: <SOPGEMR12AC907257C TRUUDUP12903CF5FFF> Tbilisi Symphony Orchestra  -  The Nutcracker, Op. 71 :Act II, Scene III, No.12 Divertissement, Coffee (Arabian Dance)  !=  Swan Lake & The Nutcracker  -  Coiffe ( Arabian Dance )
+3778d3512
+< ERROR: <SOLWAWA12A6D4FAD30 TRULOSG128F4245465> Camerata Academica  -  Camille Saint Saens - Carnival Of The Animals: No 7: Aquarium  !=  Camille Saint Saens  -  Die Fische - Aus Karneval der Tiere
+3803d3536
+< ERROR: <SOFUDDI12A8C13D9C8 TRUVJZM128F427CC57> Fairmount Girls  -  Gazebo - Sebastien Leger Anthem Remix  !=  Fairmount  -  Gazebo
+3808d3540
+< ERROR: <SOMZVNZ12A8C137AEF TRUDRIH128F427C634> Borodin Quartet  -  String Quartet No. 13 in A minor D804, Rosamunde': IV.     Allegro moderato  !=  Borodin String Quartet  -  4eme Mvt Allegro Quat Cdes D804 Rosamunde La Min
+3831d3562
+< ERROR: <SOHZCSQ12AB017E4C4 TRUXFFK128F9304A22> Ludwig van Beethoven  -   christopher maltman - 15. let brain-spinning swains  !=  Christopher Maltman / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.15 Let brainspinning swains (A. Boswell)
+3842d3572
+< ERROR: <SOONWCV12A6D4F5CD0 TRUYMWO128F1457B7F> Herbert Von Karajan  -  Così fan tutte K581 (highlights) (1988 Digital Remaster), Act I, Scene 3: Aria: Un'aura amorosa (Ferrando)  !=  Elisabeth Schwarzkopf  -  Un' Aura Amorosa Del Nostra Tesoro
+3845d3574
+< ERROR: <SODXXWT12A8C131B38 TRUYSIW128F4271232> Yo-Yo Ma  -  Quartet for Violin, Viola, Violoncello and Piano No. 3 in C minor, Op. 60/II. Scherzo. Allegro  !=  Isaac Stern  -  Quartet for Violin_ Viola_ Violoncello and Piano No. 3 in C minor_ Op. 60/II. Scherzo. Allegro
+3848d3576
+< ERROR: <SODWXQQ12AB018AFBD TRUYDAF12903C9AE33> D  -  M  !=  Dubtribe Sound System  -  7 Minutes in Sao Paulo
+3854d3581
+< ERROR: <SOWZKXZ12A58A7AE8B TRLWMUH128F425F0ED> 服部隆之  -  10  !=  Takayuki Hattori  -  21:10
+3861d3587
+< ERROR: <SONBQUW12AB018651D TRLWFXA12903CF5E5F> M  -  h  !=  Mistress  -  5th In Line
+3863d3588
+< ERROR: <SOXBJEF12A6BD4E08B TRLWAWF128EF34A17E> G  -  K  !=  Gene Loves Jezebel  -  20 Killer Hurts - Kevin Haskins Of Love & Rockets Mix)
+3870d3594
+< ERROR: <SOWADEU12AB018059D TRLWOLL128F930C6C0> Maighréad Ní Dhomhnaill  -  Martha, The Flower Of Sweet Strabane  !=  Maighread Ni Domhnaill  -  Maighread Ni Dhomhnail
+3873d3596
+< ERROR: <SOUFBXI12A6D4F941D TRLGHCA128EF34E570> Horkýže Slíže  -  Rnb soul  !=  Horkyze Slyze  -  Komisar Rex
+3878d3600
+< ERROR: <SOWCWKE12AC9075A6D TRLHWDV12903CD9E2A> J  -  F  !=  Jane Birkin  -  14 Février (Live Au Palace 2009)
+3884d3605
+< ERROR: <SOZLTEQ12AB0183286 TRLHZHZ12903CE774C> Zooey Deschanel  -  Sugar Town [In the Style of Nancy Sinatra] {Karaoke Lead Vocal Version}  !=  Stingray Music (Karaoke)  -  Sugar Town (Demonstration Version - Includes Lead Singer)
+3920,3922d3640
+< ERROR: <SOCJAOV12AB0185505 TRLBINV12903CA42D9> Zura Studio  -  なデス!!  feat. CHEHON  !=  ZURA  -  Nadesu!! Featuring CHEHON
+< ERROR: <SODSBRV12A8C13F373 TRLBPQX128F4284278> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation II
+< ERROR: <SOBOOTZ12A6D4F9714 TRLBJUO128F149E5FD> F  -  D  !=  Federation  -  18 Dummy [Instrumental]
+3933d3650
+< ERROR: <SOEGHTQ12A8C137260 TRLFOPE128F427954A> A.R. Rahman  -  Awara Bhaware (from the film 'Sapnay')  !=  Hema Sardesai_ Malaysia Vasudevan_ Hariharan_ Sadhana Sargam_ S. P. Balasubrahmanyam_ Shobha_ K. S. Chithra_ Shankar Mahadevan_ Suresh Peter_ Anuradha Sriram_ Kavita Paudwal_ Abhijeet  -  Awaara Bhanwra
+3936,3937d3652
+< ERROR: <SOIXMQT12A8C13157D TRLQRMW128F4235D3A> Recorded Live By Alan Lomax  -  Bagpipe Pipe Tunes: Hail Ro Ruadh Waternish; Daldowie's Reel; The Spider In The Graff; Slow Gaelic Air  !=  Scottish Bagpipe  -  Hail Ro Ruadh Waternish-Daldownie's Reel-The Spider In The Gaff-Slow Gaelic Air
+< ERROR: <SOQHDWY12AB018A05C TRLQRLO12903CA662C> Varios  -  Mulata con cola (Pio Leyva)  !=  Pío Leyva  -  Mulata con cola de langosta
+3946d3660
+< ERROR: <SOJYYSF12AB0185D30 TRLIMTJ12903CC5449> V  -  (  !=  Vice Squad  -  1981 (BBC John Peel Session 1/6/81)
+3955d3668
+< ERROR: <SOQKTHI12A8C137374 TRLIVIX128F4262A91> Sir Neville Marriner/Academy of St Martin-in-the-Fields  -  Symphony No. 39 in E flat major, K543: Second movement: Andante con moto  !=  Sir N Marriner/ Academy Of St.Martin  -  Sinfonie Nr.39 Es-Dur Kv 543
+3980,3981d3692
+< ERROR: <SODEOLT12A8C13F3C6 TRLPSBL128F42896FB> H  -  O  !=  House of Large Sizes  -  40 Orange Cookies
+< ERROR: <SOLTSRH12A8C13F390 TRLPOUS128F4284280> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation IX
+3987d3697
+< ERROR: <SOYRIRS12A58A7D778 TRLTIWC128F92FD3F7> Steven Brown  -  Music No. 2 (Orchestral Version)  !=  Blaine L. Reininger  -  Music #2 (Orchestral Version)
+3993d3702
+< ERROR: <SOEAKQQ12A8C13688E TRLTXNW128F42590BE> T  -  D  !=  The Car Is On Fire  -  16 Days & 16 Nights
+4018d3726
+< ERROR: <SOUIIJJ12AB01882EA TRLEAOC128F92F6F08> Esbjörn Svensson Trio  -  Premonition - Contorted  !=  E.s.t.  -  Premonition II. Contorted
+4020d3727
+< ERROR: <SOUEYBA12A58A78434 TRLELYP128F425F9A1> Alice Parker  -  I Love a Lassie, Roamin' in the Gloamin', Just a Wee Deoch & Doris, Stop Yer Ticklin' Jock, Keep Right On To the End Of the Road  !=  Stuart Anderson  -  I Love a Lassie_ Roamin' in the Gloamin'_ Just a Wee Deoch & Doris_ Stop Yer Ticklin' Jock_ Keep Right On To the End Of the Road
+4038d3744
+< ERROR: <SOGKWTF12A8C135C43 TRLSDAB128F4270D4E> Eugene Ormandy  -  Little Suite from the Anna Magdalena Notebook/IV. Marche in D Major, BWV Anh. 122  !=  The Philadelphia Orchestra  -  March from The Anna Magdalena Notebook_ BWV Anh. 122
+4061d3766
+< ERROR: <SOHLEJF12A8AE48913 TRLOVCD128F92E0BF6> Patrick Saint-Eloi  -  Tchinbé La  !=  Patrick St-Eloi  -  Tchembè La
+4064d3768
+< ERROR: <SOGYSTK12AC96185A6 TRLXBMF12903D01B3A> Bob-Chords  -  My Darling To You  !=  The Bop Chords  -  My Darling You
+4066d3769
+< ERROR: <SOLGBMB12AB0181E81 TRLXSJU128F932793D> Roedelius  -  Keine Blume irgendwo  !=  Hans Joachim Roedelius  -  Kleine Blume Irgendwo (Little Flower Somewhere)
+4094d3796
+< ERROR: <SORZKGS12AB018F28A TREMKBC12903CCB98E> 陶喆  -  桂冠英雄  !=  David Tao  -  Heroes
+4122d3823
+< ERROR: <SODXQCO12A8C13A03C TREHYJA128F427BAB9> 諫山実生  -  あなたに贈る詩 (new version)  !=  Mio Isayama  -  ANATANI OKURU UTA (new version)
+4132d3832
+< ERROR: <SOFXDOP12A6D4F9C76 TRERBVU128F1488546> Γιάννης Αγγελάκας  -  Σιγά Μην Κλάψω (Dub Mix)  !=  Giannis Aggelakas  -  Siga Min Klapso (Dub Mix)
+4135d3834
+< ERROR: <SOAIAIK12A8C136F3D TRERIGC128F427382C> The Karaoke Channel  -  Mercury Blues (Karaoke Version) (In the style of Alan Jackson)  !=  Sound Choice Karaoke  -  Mercury Blues (In The Style of Alan Jackson) - Karaoke
+4138d3836
+< ERROR: <SOJJFVN12AB01818B5 TRERLVG128F930178F> The 13th Floor Elevators  -  Splash 1 - Original  !=  International Artists  -  Splash 1
+4150d3847
+< ERROR: <SOOLVFB12A6D4FC07A TREBADU128F9304E70> Johannes Brahms  -  Symphony No. 4 Op. 98: Allegro giacoso  !=  The London Fox Orchestra  -  Symphony No. 4 Op. 98 In E Minor: Allegro Giacoso
+4160d3856
+< ERROR: <SOIKHPD12AB017E321 TREFMHK128F93049D8> Ludwig van Beethoven  -   sunset  !=  Sir Thomas Allen / Elizabeth Layton / Ursula Smith / Malcolm Martineau  -  No.2 Sunset (Walter Scott)
+4165d3860
+< ERROR: <SOSMGIP12A81C20461 TREFSRF128F42558B3> 上妻宏光  -  Furin Kazan -Tsuki Sayu Yoru-  !=  Akira Senju  -  TUKISAYu YORU
+4196,4197d3890
+< ERROR: <SOXUEOC12AAFF419DE TREAPEE128F92DB973> Magnatune Compilation  -  Tanya Tomkins and Eric Zivian: Beethoven 7 variations on a theme from the Magic Flute in Eb  !=  Tanya Tomkins and Eric Zivian  -  7 variations on a theme from the Magic Flute in Eb WoO 46
+< ERROR: <SOCHFYV12A81C2105A TREAESL128F425511D> Άντζελα Δημητρίου  -  Έλα, Έλα  !=  Angela Dimitriou  -  Ela_ Ela
+4210d3902
+< ERROR: <SOFTAUL12AB018133C TREPTOU128F9304A82> Ludwig van Beethoven  -   sion, the son of evan  !=  Catrin Wyn Davies / Christopher Maltman / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.1 Sion_ the son of Evan (Mrs. Grant)
+4221d3912
+< ERROR: <SOTLQMX12AB018AD16 TREURFM12903C9A092> Against the Grain  -  Sim City (Ceballos & Santana Remix)  !=  Joseph Anthony_ Thomas Penton  -  Against the Grain
+4230d3920
+< ERROR: <SOEUSIP12AC468D56A TRELGBD12903CEC67C> S  -  D  !=  Skull Duggrey  -  5 Day Hustle
+4235d3924
+< ERROR: <SOGBRCX12AB01865B3 TRELLIQ12903CA087C> The London Pops Orchestra  -  Rosenman Star Trek IV, The Voyage Home  !=  RPO  -  Star Trek IV: The Voyage Home
+4245d3933
+< ERROR: <SOKPOPS12AB017C79F TREEVXF128F92F2967> 陳奕迅  -  Seem - Digital Dog Remix  !=  Eason Chan  -  Seem
+4255,4256d3942
+< ERROR: <SOLNGSR12AB0186253 TREJDSD12903D06979> Scottish Chamber Orchestra  -  Violin Concerto in A minor, BWV 1041: I. Allegro  !=  Dr. Jeffrey Thompson  -  Violin Concerto in A Minor_ BWV
+< ERROR: <SOBINOW12AB0183B60 TREJDVN128F932213B> Luciano Pavarotti  -  O soave Fanciulla  !=  Pavarotti  -  Oh Fede Negar Potessi
+4260d3945
+< ERROR: <SOAYMTN12A8C13C971 TRESRAJ128F4284850> Mathematics  -  Drummer  !=  Theodore Unit feat. Ghostface_ Method Man_ Streetlife & Trife  -  The Drummer
+4271d3955
+< ERROR: <SOLSIIB12AB018849F TREVQGM12903C99A65> The Cool Kids  -  Ismael, das Kamel (Remix)  !=  Cool Kids - Laura Zita  -  Ismael_ das Kamel
+4285d3968
+< ERROR: <SOMMVJL12A8C13A73B TREDZUN128F427089F> American Boy Choir  -  What is pink?: The house on the hill  !=  Patricia Petitbon  -  The House On The Hill/What Is Pink
+4329,4330d4011
+< ERROR: <SOOAAUQ12AB018760D TRJMDBG12903CF26AE> Real McCoy  -  Love & Devotion  !=  Mc Sar  -  Love and Devotion
+< ERROR: <SOYVLJY12A8C142613 TRJMXCE128F92F4963> Janet Price  -  Mario Padilla: Act Three, "Ora fatal, giungesti!" (Pedro)  !=  Gaetano Donizetti  -  Donizetti: Maria Padilla: Ora fatal_ giungesti! - Pedro
+4350d4030
+< ERROR: <SOHURXC12A58A7A074 TRJGEEO128F4292FFD> Lenny McDowell  -  Free Fall  !=  Silent Feelings  -  Free Fall - Lenny Mac Dowell
+4352d4031
+< ERROR: <SOKMDGT12AB0181FCB TRJGOXI128F9304A41> Ludwig van Beethoven  -   christopher maltman, felicity lott, toby spence - 8. farewell mirth and hilar...  !=  Toby Spence / Felicity Lott / Marieke Blankestijn / Ursula Smith / Christopher Maltman / Malcolm Martineau  -  No.8 Norah of Balamagairy (A. Boswell)
+4355d4033
+< ERROR: <SOUELND12A8C13720E TRJGYON128F426AFCB> 黃立行  -  Cool,Not!  !=  Stanley Huang  -  Cool_Not!
+4381d4058
+< ERROR: <SOTTMMP12A58A7BB20 TRJBZXB128F428427E> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation VII
+4383d4059
+< ERROR: <SOOIESW12AB017F798 TRJBEJY128F92FDD1E> Frederik die kleine Maus  -  Alle meine Entlein  !=  Frederik  -  Alle meine Entchen
+4404d4079
+< ERROR: <SOPCSBZ12AB0181559 TRJIQWK128F92F3552> 陳奕迅  -  Shang Xin - Live  !=  Eason Chan  -  Shang Xin
+4419d4093
+< ERROR: <SOIUGJW12AC9070FF1 TRJADWN12903CF709F> Lorna Anderson  -  Mass No. 9 in B flat major, Hob.XXII:10, "Missa Sancti Bernardi von Offida", "Heiligmesse": Sanctus  !=  Stephen Varcoe  -  Mass No. 9 in B flat major_ Hob.XXII:10_ "Missa Sancti Bernardi von Offida"_ "Heiligmesse": Sanctus
+4430d4103
+< ERROR: <SOJBKIK12A6D4FA34F TRJNXWR128F4227F22> Somewhere Over The Rainbow  -  Hallelujah! (LP Version from Hit the Deck)  !=  Hollywood Musicals  -  Hallelujah 1955
+4452d4124
+< ERROR: <SOYBFSA12A58A7B371 TRJUKDQ12903D09B02> L  -  m  !=  Lumen  -  6 milliardov
+4457d4128
+< ERROR: <SOUMBKA12A6701E752 TRJLFFN128E078B7DE> Круиз  -  V ogon' !  !=  Kruiz  -  In Flames - Russ. Version
+4482d4152
+< ERROR: <SOWHYMB12A58A78C88 TRJJXUU128F42BA37E> A3  -  The Moon Has Lost the Sun  !=  Alabama 3  -  The Moon Has Lost It's Stars
+4494d4163
+< ERROR: <SOKHEEJ12AC468C00C TRJVABB12903CF5404> Bill Bruford  -  The Sixteen Kingdoms Of The Five Barbarians  !=  Bruford  -  5G
+4497d4165
+< ERROR: <SOMBPAO12A6D4FCD99 TRJDMYY128F14AD3CE> Original Score  -  Funeral_Rebuilding Serenity  !=  David Newman  -  Funeral / Rebuilding Serenity
+4511d4178
+< ERROR: <SOPWUWH12A8C135C4A TRJOIQT128F42643ED> Owain Arwel Hughes  -  Orchestral Suites BWV1066-9: Air ('Air on the G string') from Suite No. 3 in D  !=  Halle/Hughes  -  Air (Orchestral Suite No 3 In D Major Bwv 1068_ Mo
+4520,4521d4186
+< ERROR: <SOGNHEW12AB018284F TRJXKTN128F9333261> 潘瑋柏  -  Zhuan Ji - Cantonese Version  !=  Will Pan  -  Zhuan Ji
+< ERROR: <SOOSPMB12A6D4F6078 TRJXKHF128F145336A> Deborah Polaski  -  Elektra : "Es geht ein Lärm los" [Elektra, Chrysothemis]  !=  Daniel Barenboim  -  Strauss_ R. : Elektra "Es geht ein Lärm los" [Elektra_ Chrysothemis]
+4529,4530d4193
+< ERROR: <SOITQEI12AB018D248 TRJKSES12903CD0375> Budapest Philharmonic Orchestra  -  Dessert - Romantic Notturno: Serenade Melancolique, Op. 26  !=  Budapest Strings  -  Serenade Melancolique_ op. 26
+< ERROR: <SOHDWUV12A58A796EE TRJKSZX128F421512F> Judge D  -  Dust to Dust  !=  SubNoize Souljaz  -  Dust 2 Dust (featuring D-Loc and Judge D)
+4532d4194
+< ERROR: <SOTRMRG12A8C132168 TRJKXKP128F930A1BA> P  -  F  !=  Phil Lee  -  3 Faces In The Window
+4541,4543d4202
+< ERROR: <SOEHWSX12AB018CC8F TRSMHPI12903CD0C15> Paul Oakenfold  -  Firefly - Swedish Egil & Carl Noren Remix  !=  Oakenfold  -  Firefly (feat. Matt Goss)
+< ERROR: <SOAUCLY12AB0188D7F TRSMBJN12903CE1204> English Chamber Orchestra  -  Clarinet Concerto in A major, K.622: i. Allegro  !=  Wolfgang Amadeus Mozart  -  Clarinet Concerto 1st Movement
+< ERROR: <SOAPYLC12A8C13C344 TRSMSVT128F427F8B7> The Karaoke Channel  -  I'm Sorry (In the Style of "John Denver") [Karaoke Version]  !=  Sound Choice Karaoke  -  I'm Sorry (In The Style of John Denver) - Karaoke
+4567d4225
+< ERROR: <SOQYOLE12A6D4F58C0 TRSGDQT128F147CBF8> Alison Hinds  -  Roll It Gal (Rishi Rich Remix)  !=  Rishi Rich  -  Roll It Gal Feat. Alison Hinds & Juggy D
+4580,4581d4237
+< ERROR: <SOUBVUV12AB018D78D TRSRRMT12903CDEFE4> Sandra de Sá  -  Solidão - Live  !=  Sandra Sá  -  Solidão
+< ERROR: <SOTCSFX12A58A7C89B TRSRAXW128F42A0393> K  -  L  !=  Kayah & Goran Bregovic  -  100 Lat Mlodej Parze (Long Live The Bride And Groom!) (Tanti Auguri Ai Giovani Sposi)
+4601d4256
+< ERROR: <SOWVAJL12A58A7C99C TRSFHLP128F931D03E> Relaxing Piano Masters  -  Etudes, Opus 25 n.11 - Winter Wind  !=  Dr. Relax  -  Chopin - Etudes_ Opus 25  n. 11 Winter Wind
+4623d4277
+< ERROR: <SOTAHDV12A8C13FB0B TRSZCKQ128F427CDA5> T  -  h  !=  Blue Sky Boys  -  8th Of January
+4630d4283
+< ERROR: <SOSHNAK12A67AE1093 TRSZXPM12903CA10C5> Pt. Ravi Shankar  -  Kaise Din Beete Kaisi Beeti Ratiyan  !=  Ravi Shanker  -  Kaisey Din Beetey
+4636d4288
+< ERROR: <SOVJXKD12A58A7C16E TRSIBER128F4237803> Elio Revé & Su Charangón  -  Lo Que Tu Esperabas  !=  Elio Reve Jr.  -  Carlito Buey
+4638d4289
+< ERROR: <SOJBNNN12A8C133601 TRSIEVC128F426C744> Original Broadway Cast Recording  -  null: Check It Out! (The Company)  !=  Original Broadway Cast;The Company  -  The Life/Check It Out! (The Company)
+4646d4296
+< ERROR: <SOGVOFN12AB018C44A TRSABHD12903CD4845> Franz Liszt Chamber Orchestra  -  Main Course - Piano Candlelight Dinner: Piano Sonata No. 14 In C Sharp Minor, Moonlight - I. Adagio sostnuto  !=  Evelyne Dubourg  -  Piano Sonata No. 14 in C-Sharp Minor_ Op. 27_2: I. Adagio Sostenuto
+4648d4297
+< ERROR: <SODYVLM12AB018A4B9 TRSAUUU12903CCC1ED> Luciano Pavarotti  -  Idomeneo - Il Padre Adorato ... Ah Qual Gelido Orror  !=  Pavarotti  -  0 Il Pardre Adorato
+4651c4300
+< ERROR: <SOQHWJX12A8C143938 TRSASIF128F931BCB4> Cab Calloway  -  Willow Weep For Me  !=  Billy Cotton & His Band  -  Shoe Shine Boy                                                               
+---
+> ERROR: <SOQHWJX12A8C143938 TRSASIF128F931BCB4> Cab Calloway  -  Willow Weep For Me  !=  Billy Cotton & His Band  -  Shoe Shine Boy
+4688d4336
+< ERROR: <SOJMPNK12AB0181535 TRSUTEG128F92F354B> 陳奕迅  -  Ting Ting - Live  !=  Eason Chan  -  Ting Ting
+4693d4340
+< ERROR: <SONREFW12AC3DF48C8 TRSUKBU12903CFF39B> New Zealand Symphony Orchestra  -  Scenes with cranes, Op. 44, No. 2: Kuolema (Death), Incidental music, Op. 44 (revised version): No.  !=  Pietari Inkinen  -  Scenes with cranes_ Op. 44_ No. 2: Kuolema (Death)_ Incidental music_ Op. 44 (revised version): No. 
+4705d4351
+< ERROR: <SOXNXIZ12A8C1414AA TRSLDVT128F4291F6C> Judge D  -  Uncle Sam (feat. Saint Dog)  !=  SubNoize Souljaz  -  God Damn Uncle Sam (Saint Dog_ Daddy X_ Judge D)
+4717d4362
+< ERROR: <SOBEOWB12AB0181FF3 TRSJPEJ128F9304A4A> Ludwig van Beethoven  -   ruby philogene - 14. paddy o'rafferty  !=  Ruby Philogene / Elizabeth Layton / Ursula Smith / Malcolm Martineau  -  No.14 Paddy O'Rafferty (A. Boswell)
+4722d4366
+< ERROR: <SOQBJHE12AB01885ED TRSJKBD128F93223F8> Marvaless  -  See the Light (feat. C-Bo)  !=  C-Bo  -  I Can't See The Light
+4736d4379
+< ERROR: <SOQOPJP12A6D4F8BF5 TRSVZCA128F145D7AA> Anthony Williams  -  Two Pieces Of One: Red (Rudy Van Gelder Edition) (1999 Digital Remaster)  !=  Tony Williams  -  Two Pieces Of One: Red (Rudy Van Gelder 24Bit Mastering) (1999 Digital Remaster)
+4750d4392
+< ERROR: <SONZNHU12A8C13AF79 TRSDSEQ128F427C8D4> L  -  E  !=  Leif Ove Andsnes  -  9 Etudes-tableaux Op. 33: No. 3 in E flat minor
+4772d4413
+< ERROR: <SODFULS12A8C13524B TRSKQTB128F4267A0E> Flatt & Scruggs and The Stanley Brothers  -  What's Good For You  !=  Lester Flatt & Earl Scruggs  -  What's Good About It
+4774d4414
+< ERROR: <SORPZJY12AB018CE11 TRSKDFW12903CD0E77> Pegz  -  Blind Man  !=  M-Phazes  -  Blind Man ft. Pegz
+4843d4482
+< ERROR: <SOIMJGD12A8C134CF3 TRVRVEX128F425CE3C> Maurizio Mastrini  -  Etudes Opp. 10, 25 and posth: C minor, Op. 25/12  !=  Andrei Gavrilov  -  Etudes Op.25 (2006 Digital Remaster): No.12 in C minor
+4893d4531
+< ERROR: <SOSKGET12A8AE47E6F TRVABYZ128F4230BBC> American Indian Ensemble  -  My Enemy, I Come After Your Good White Horse (Arikara)  !=  Various Indian Tribes  -  My Enemy_ I Come After Your Good White Horse
+4912d4549
+< ERROR: <SODBFYY12AB018A26A TRVPGAI12903CA67E3> N  -  S  !=  Nickodemus  -  2 Sips & Magic (Kush Arora Remix)
+4915d4551
+< ERROR: <SOFFOVU12A6D4F75E4 TRVPQKA128F145D501> G  -  d  !=  Greg Osby  -  52nd Street Theme (Live)
+4928d4563
+< ERROR: <SOCJIBF12A8C138A82 TRVTTLS128F428AB15> D  -  M  !=  Dungeon Family  -  6 Minutes (Dungeon Family It's On)
+4931,4932d4565
+< ERROR: <SOMNRXJ12AB0184DDB TRVTSUJ128F932B81B> Schuch & Darlington & Lonquich & Hamelin & Sloane  -  Piano Concerto No 5 in F op. 103 -: Andante - Allegretto tranquillo - Andante (2)  !=  Marc-André Hamelin & Steven Sloane & Bochumer Sinfoniker  -  Saint-Saens_ Camille: Piano Concerto No 5 in F op. 103 - Andante - Allegretto tranquillo - Andante (2)
+< ERROR: <SOYAQIZ12AB018BF99 TRVTDDG12903CAFEFA> Karaoke Diamonds  -  Golden Years (Karaoke Version In the Style of David Bowie)  !=  Hot Fox Karaoke  -  Absolute Beginners (In The Style Of 'David Bowie')
+4957d4589
+< ERROR: <SOERHOF12A8C13B1DC TRVEVHG128F4271DFE> Antonio Vivaldi  -  Four Seasons: Winter 1st Mvt., The  !=  Alexander Pervomaysky; Carlos Ungar & The Baroque Festival Orchestra  -  The Four Searson - Winter"_ op. 8: x. Allegro Non Molto
+4959d4590
+< ERROR: <SOGOYWL12A6D4F8B86 TRVJCPF128F1454DEA> Graham Clark  -  Busoni : Die Brautwahl : Act 2 "Hä, hä, hä" [Bensch, Thusman, Leonhard, Kommissionsrat]  !=  Daniel Barenboim  -  Busoni : Die Brautwahl : Act 2 "Hä_ hä_ hä" [Bensch_ Thusman_ Leonhard_ Kommissionsrat]
+4964d4594
+< ERROR: <SOJJMSO12A58A79D7D TRVJVRP128F4272DE8> D  -  M  !=  dub-L  -  87 Monkeys (feat. BASHTON The InvizabulMan_ GM Grimm And Lord Scotch)
+4966d4595
+< ERROR: <SOFSSFZ12A8AE44EE1 TRVJYQN128F422A896> Pablo Casals  -  Sinfonia Concertante for Violin, Viola and Orchestra in E-flat Major, KV. 364/III. Presto  !=  Isaac Stern_ William Primrose  -  Sinfonia Cencertante in E Major_ K. 364: III. Presto
+4971d4599
+< ERROR: <SOIVLTK12AB018A7F1 TRVSUJC12903CDC612> Purcell Edition  -  Timon of Athens Z632 : Act 5 "Triumph, victorious love" [Tenor, Bass, Chorus]  !=  John Eliot Gardiner  -  Timon of Athens Z632 : Act 5 "Triumph_ victorious love" [Tenor_ Bass_ Chorus]
+4986d4613
+< ERROR: <SOAGFUO12A58A7CC50 TRVDCHQ128F931E1F0> Israel Philharmonic Orchestra  -  Summer: Allegro Non Molto (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Allegro Non  Molto; Allegro
+4991d4617
+< ERROR: <SOCNVLZ12A6701E247 TRVOWAS128E078879E> East 17  -  Each Time  !=  E-17  -  Each Time - Radio Edit
+4997d4622
+< ERROR: <SOSLLKU12AB0182115 TRVXWVG128F9340F1F> Hip Hop DJs United  -  A Milli (Made Famous by Lil Wayne)  !=  Hip Hop Beat Makers  -  A Millie (as made famous by Lil Wayne)
+5007d4631
+< ERROR: <SOHQFDF12AB017C808 TRVKBXO128F92FDD43> Frederik die kleine Maus  -  Backe, Backe, Kuchen - Karaoke (Karaoke)  !=  Frederik  -  Backe_ Backe_ Kuchen
+5030d4653
+< ERROR: <SOXLVFF12A8C136BF0 TRDWGSI128F42641F9> Placido Domingo/Mirella Freni/Riccardo Muti/Giorgio Zancanaro  -  La forza del destino, Act III: A buon mercato shi vuol comprare? (Mastro Trabuco)  !=  Ernesto Gavazzi/Coro del Teatro alla Scala_ Milano/Orchestra del Teatro alla Scala_ Milano/Riccardo Muti  -  La forza del destino_ ACT 3: A buon mercato shi vuol comprare? (Mastro Trabuco)
+5035d4657
+< ERROR: <SOBSGLJ12A8C144678 TRDWJCR128F92F6517> Soundtrip Ireland  -  Sean Sa Ceo / Trad Reel / The Sailr's Bonnet / Mac Fadden's  !=  Gerry O'Connor  -  Sean Sa Ceo Reels
+5041d4662
+< ERROR: <SOEYWOR12AB018D0F0 TRDGQKJ12903CE120B> New Leipzig Bach Collegium Musicum  -  Main Course - Mozart Dinner Classics: Serenade No. 10 In B Flat Major - Gran Partita, III. Adagio  !=  Wolfgang Amadeus Mozart  -  Serenade In B Minor
+5050d4670
+< ERROR: <SOEJZNU12A8C1376E3 TRDHPDZ128F4263D5B> Aldo Ciccolini  -  Trois Morceaux en forme de poire (1903) (2000 Digital Remaster): II: Prolongation du même (Au pas)  !=  Ciccolini_ Aldo / Tacchino_ Gabriel  -  Prolongation Du Meme
+5053d4672
+< ERROR: <SOYXEKT12A6BD4F2E3 TRDHJDJ128EF34A638> M  -  T  !=  Mac Curtis  -  9 Times Out Of 10
+5064d4682
+< ERROR: <SOMORXE12AB01820BF TRDRCZF128F9312D50> 李雲迪  -  Chopin: Scherzo No.1 in B minor, Op.20  !=  Yundi Li  -  Scherzo No.1 in B minor_ Op.20
+5069d4686
+< ERROR: <SOUDRIR12A58A7A848 TRDRZOH128F427D6FB> The War On Drugs  -  Rodelinda, Regina dei Longobardi, ACT III, Scenes 6 & 7: Aria: Vivi, tiranno! (Bertarido)  !=  Sophie Daneman/Daniel Taylor/Adrian Thompson/Catherine Robbin/Robin Blaze/Christopher Purves/Raglan Baroque Players/Nicholas Kraemer  -  Rodelinda_ Regina dei Longobardi_ ACT III_ Scenes 6 & 7: Aria: Vivi_ tiranno! (Bertarido)
+5073d4689
+< ERROR: <SOTZBOZ12AB017E5FC TRDRSOT128F9303B60> Ordo Equilibrio  -  In Nomeni Dei Nostri, Satanas Luciferi Excelsi-In Hoc Signo Vinces.  !=  Ordo Rosarius Equilibrio  -  In Nomeni Dei Nostri_ Satanas Luciferi Excelsi - In Hoc Signo Vinces
+5087d4702
+< ERROR: <SOYKMEK12A6D4FB61B TRDFRVN128F14B0DE0> S  -  B  !=  Smalltown Poets  -  100 Billion Watts  (Third Verse Album Version)
+5100d4714
+< ERROR: <SOYKATU12A58A7F8AA TRDZGWR12903CDD9EA> C  -  m  !=  Candiria  -  9mm Solution
+5113d4726
+< ERROR: <SOEZMZV12AB017BCAB TRDIBYB128F92FE997> Bilal  -  Souhila  !=  Cheb Bilal  -  Goul Oui Goul Oui
+5115d4727
+< ERROR: <SOPSZMR12AB01802D4 TRDIQQC128F92F62F7> Tito Puente Jr.  -  Oye Como Va (Bass Monkey Remix)  !=  Tito Puente Jnr (ft India)  -  Oye Como Va - Bassmonkeys Remix
+5154d4765
+< ERROR: <SOWABKF12AB018A573 TRDTLDE12903CAF86F> Hollywood Studio Orchestra  -  The Girl With The Sun In The Hair (James Bond:You Only Live Twice)  !=  L' Orchestra Cinematique  -  The Girl With the Sun in Her Hair
+5159d4769
+< ERROR: <SOYRAOO12A8C13215C TRDUFGZ128F930A1A1> P  -  F  !=  Phil Lee  -  2 For The Price of 1
+5170d4779
+< ERROR: <SOMPLXZ12A67ADA1F2 TRDLJJD128E0794FDF> Royal Manchester Ballroom Orchestra  -  Memory  !=  Günter Noris  -  Memory_ ( Rumba aus "Cats" )
+5178d4786
+< ERROR: <SODOHBN12A8C140941 TRDEJPX128F4284290> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation XXIV
+5189d4796
+< ERROR: <SOXZUGL12B34F1C49F TRDJKHU128F92F7B8B> Frédéric Chopin  -  Nocturne No. 2 in E flat Major, Op. 9,2  !=  Slovak Philharmonic Orchestra  -  Nocturne_ Nr.2_ Es-Dur_ op. 9
+5194d4800
+< ERROR: <SOSSHVK12A81C1F84D TRDSAWY128F424FFE3> Sasha  -  & A Half feat. Alexander East (I_  !=  Phonique  -  99 & A Half featuring Alexander East (I:Cube Remix)
+5203d4808
+< ERROR: <SOPIXCQ12AC4688926 TRDVFDK12903D11270> SinfonieorChester des Hessischen Rundfunks  -  Der Barbier von Bagdad : Act II - Ja, frohe Kunde bring' ih meiner Tochter  !=  Choir and Orchestra des Hessischen Rundfunks_ Otto Matzerath_ Max Noack_ Julia Costa_ Benno Kusche_ Helmut Krebs  -  Der Barbier Von Baghdad: Act II
+5208d4812
+< ERROR: <SOUWWXG12AB01802DC TRDVDDL128F93466C9> S  -  S  !=  Suzanna Lubrano  -  2 Steps Back
+5225d4828
+< ERROR: <SOGYGAE12A58A81182 TRDOBJF128F149012E> Chosen Few  -  Me Gustan Todas (Chosen Few Remix) (Feat. Reychesta Secretweapon)  !=  Fuego Featuring Reychesta Secretweapon  -  Me Gustan Todas (Chosen Few Remix) (Explicit) (Feat. Reychesta Secretweapon)
+5237d4839
+< ERROR: <SOAFRIN12A81C22087 TRDXYEU128F4230531> Frédéric Chopin  -  Waltz No. 7 in c sharp minor, Op. 64,2  !=  Peter Schmalfuss  -  Walzer Nr. 7 op. 64_2 Cis-Moll
+5244d4845
+< ERROR: <SOQBHQZ12AB0186D20 TRDKLSH12903CA3F53> 蕭亞軒  -  坦白  !=  Elva Hsiao  -  Confession
+5267d4867
+< ERROR: <SOKAXRD12A8C13640A TROWHZJ128F427602F> Frankie Feliciano  -  Gigolo Supreme/After The Storm (Original Mix)  !=  Gigolo Supreme  -  After The Storm (Frankie Felicano's Original Mix)
+5284,5286d4883
+< ERROR: <SOWEIBT12A6701C040 TROGPZO128F930B703> András Schiff  -  Haydn : Piano Sonata No.59 in E flat major Hob.XVI, 49 : III Finale - Tempo di Minuet  !=  Thalia Myers  -  Arietta No. 1 in E-Flat Major With 12 Variations_ Hob. XVII - 3
+< ERROR: <SOGWQAW12AB017E51D TROGJYS128F9304A36> Ludwig van Beethoven  -   ruby philogene, christopher maltman - 5. i dream'd i lay where flow'rs were s...  !=  Ruby Philogene / Christopher Maltman / Marieke Blankestijn / Ursula Smith / Malcolm Martineau  -  No.5 I dream'd I lay where flow'rs were springing (R. Burns)
+< ERROR: <SOTSETR12AB01868E7 TROHCSY12903CB1FF2> A-Team  -  Tijuana  !=  Bliss_ Painkiller  -  Tijuna
+5298d4894
+< ERROR: <SOFYDZX12A81C1FA31 TROCWDB128F930253A> Tune Brothers  -  I Like It (Ian Carey's Ghetto Fabulous Mix)  !=  London Residents & Roland Clark  -  Valley of House (Ian Carey Remix)
+5304d4899
+< ERROR: <SOQGBWW12AB01879CB TROCKBO12903CA707A> Bill Bruford  -  One Of A Kind - Part Two (Live)  !=  Bruford  -  One Of A Kind (Part 2)
+5318d4912
+< ERROR: <SOWSBRZ12A8C133E3F TROBLXF128F4270D0C> Banda Caliente  -  1 2 3  !=  The Party Group  -  1_2_3
+5326d4919
+< ERROR: <SOAPCDL12A8C135683 TROFZEG128F42509D9> The Karaoke Channel  -  Chrome Plated Heart [In the Style of Melissa Etheridge] {Karaoke Lead Vocal Version}  !=  Sound Choice Karaoke  -  Chrome Plated Heart - Karaoke
+5331,5332d4923
+< ERROR: <SOYUEVS12AF72AA436 TROFYLM128F422AEF2> C  -  t  !=  Chrome Division  -  1St Regiment
+< ERROR: <SOZZWOY12AB01853E5 TROFYZU128F92FF51D> Neues Bachisches Collegium Musicum  -  Aperitif - Baroque Dreams: "The Four Seasons": Winter - Largo  !=  Béla Banfalvi_ Budapest Strings  -  Concerto f-moll_ op. 8_ Nr. 4_ RV 297: Largo
+5348d4938
+< ERROR: <SOLUSUO12A8AE48B1B TROZLVO128F4240B82> Bad Boys 2  -  Show Me Your Soul - P. Diddy, Lenny Kravitz, Pharrell Williams, Loon   Amended Version  !=  P. Diddy  -  Show Me Your Soul (P. Diddy_ Lenny Kravitz_ Pharrell Williams_ Loon) (Amended Version)
+5360d4949
+< ERROR: <SOJPAFO12AB01833E0 TROIATH128F931C129> Giacomo Puccini  -  Tosca / Act I - "Ora sta mi a sentir...sta sera canto!"  !=  Francesco Molinari Pradelli  -  Ora stammi a sentir
+5363,5364d4951
+< ERROR: <SOBBWTS12A6D4F639B TROISAN128F1457CC7> Herbert von Karajan/José Carreras/Barbara Hendricks/José Van Dam  -  Don Carlo (1884 Four Act Version) (1988 Digital Remaster), Act I, Scene 2: La Regina! (Coro di Dame/Eboli/Elisabetta/Tebaldo/Rodrigo)  !=  Agnes Baltsa/Mirella Freni/Edita Gruberova/Piero Cappuccilli/Chöre der Deutschen Oper Berlin/Walter Hagen-Groll/Berliner Philharmoniker/Herbert von Karajan  -  Don Carlo (1884 4 Act Version) (1988 Digital Remaster)_ ATTO PRIMO/ACT 1/ERSTER AKT/PREMIER ACTE_ Scena seconda/Scene 2/Vierte Szene/Deuxième Scène: La Regina! (Coro di Dame/Eboli/Elisabetta/Tebaldo/Rodrigo)
+< ERROR: <SONNOYX12A6D4F86D8 TROIDBY128F146ED3E> Sir Neville Marriner/Academy of St Martin-in-the-Fields  -  Symphony No. 39 in E flat major, K543: First movement: Adagio - Allegro  !=  Berliner Philharmoniker / Herbert von Karajan  -  Du Gamla_ Du Fria - National Anthem of the Kingdom of Sweden
+5371,5372d4957
+< ERROR: <SOCQXEL12AB018C9EE TROAZRO12903CBB097> Таліта Кум  -  ya  !=  Talita Kum  -  7 ya
+< ERROR: <SOHJQNW12A58A7930D TROAIPN128F92D8C8F> Iona Brown  -  Symphony No.33 KV 319 in B flat major: Allegro assai  !=  The London Fox Orchestra  -  Symphony No. 33 In B-Flat Major: Allegro Assai
+5378d4962
+< ERROR: <SOQBZYX12AB017F763 TROAJNM128F92FDD2B> Frederik die kleine Maus  -  Alle Vöglein sind schon da (Instrumentalversion)  !=  Frederik  -  Alle Vögel sind schon da - Karaoke
+5388d4971
+< ERROR: <SOOZCCR12A6D4FA7B6 TROPGUC128F149B5A2> Fat Jon As Maurice Galactica  -  years  !=  fat jon  -  14 years
+5393d4975
+< ERROR: <SORNZHV12AB018D7A3 TROPYUK12903CDEFED> Sandra de Sá  -  Vale Tudo - Live  !=  Sandra Sá  -  Vale Tudo
+5400d4981
+< ERROR: <SOGUYFQ12A8C140945 TROTIUK128F4284291> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation XXV
+5409d4989
+< ERROR: <SOTQCNP12AB01840B8 TROUOUC12903CAA1D2> Γιώργος Τσαλίκης  -  Xenychtao - Live  !=  Giorgos Tsalikis  -  Xenychtao
+5420d4999
+< ERROR: <SOJSJRL12AB0182901 TROEAGX128F93554E5> Eels  -  Concerto For Violin And Orchestra No. 2 In D Major, KV 211: 2. Andante (Cadenza: Katrin Scholz)  !=  Kammerorchester Berlin & Katrin Scholz  -  Concerto For Violin And Orchestra No. 2 In D Major_ KV 211: 2. Andante
+5446d5024
+< ERROR: <SOWCEXO12A8C13A03A TROVREU128F427BAB8> 諫山実生  -  とおりゃんせ  !=  Mio Isayama  -  TOORYANSE
+5476d5053
+< ERROR: <SOKQESI12AB01838D2 TROOXCH128F92F3540> 陳奕迅  -  Guai Wu - Live  !=  Eason Chan  -  Guai Wu
+5478d5054
+< ERROR: <SOZINVM12A8C1367B7 TROXWWK128F4264995> Carlo Maria Giulini  -  Schubert: Ave Maria, "Ellens Gesang III", D839  !=  Kiri Te Kanawa / St. Paul's Cathedral Choir / Thelma Owen / English Chamber Orchestra / Barry Rose  -  Ave Maria_ "Ellens Gesang III"_ D839
+5492d5067
+< ERROR: <SOUAVLF12A8C13737C TROXKZY128F4262A94> Sir Neville Marriner/Academy of St Martin-in-the-Fields  -  Symphony No. 39 in E flat major, K543: Fourth movement: Finale (Allegro)  !=  Sir N Marriner/ Academy Of St.Martin  -  Sinfonie Nr.39 Es-Dur Kv 543
+5503d5077
+< ERROR: <SOORUPS12AAF3B4F40 TROKYQP128F92F7ED2> Agnes Baltsa [Mezzo-Soprano]  -     Samson, recherchant ma présence  !=  Agnes Baltsa / Symphonieorchester des Bayerischen Rundfunks / Sir Colin Davis  -  Samson_ recherchant ma présence
+5514d5087
+< ERROR: <SOWVNYY12A8C137A59 TROYOWM128F4265ED4> TNT  -  Racist People featuring Roll Deep  !=  Roll Deep  -  Racist People (Album Version)
+5516d5088
+< ERROR: <SOSPTAC12A81C21C75 TRXMZKH128F42944DA> Agatsuma  -  Under the Moon  !=  Hiromitsu Agatsuma  -  Tsuki no Shita de
+5538d5109
+< ERROR: <SOTOSZB12A8C145B9F TRXGFHG128F92F0F2A> Paul Horn  -  Eye of the Wind (World)  !=  R. Carlos Nakai  -  Eye of the Wind (from Inside Monument Valley) (World)
+5543d5113
+< ERROR: <SOUTGTG12A6D4FCD98 TRXGVFS128F14AD3CD> Original Score  -  Jane & Zoe_Final Battle  !=  David Newman  -  Jane & Zoe / Final Battle
+5549d5118
+< ERROR: <SOKYFSC12AB018A17D TRXHAFX12903CAA180> Γιώργος Τσαλίκης  -  Apolyomai - Live  !=  Giorgos Tsalikis  -  Apolyomai
+5562d5130
+< ERROR: <SOXRKEJ12AB0186F9F TRXCPVD128F93383CF> Wanessa Camargo  -  Knock, Knock, Knock (Up, Up, Up)  !=  Wanessa  -  Knock_ Knock_ Knock (Up_ Up_ Up)
+5568d5135
+< ERROR: <SOZTQMU12A8C143B9D TRXRGHC128F92D5EB8> Lisa DeBenedictis  -  The Cuckoo  !=  Magnatune Compilation  -  Cuckoo (Lisa Debenedictis)
+5577d5143
+< ERROR: <SOCPPIP12A6D4F878B TRXBWTU128F148569A> Phyllis Bryn-Julson  -  Stravinsky : Le rossignol : Act 1 "Voici l'endroit, près de ces arbres" [La Cuisinière, Le Chambellan, Le Bonze, Les Courtisans, Le Rossignol]  !=  Pierre Boulez  -  Stravinsky : Le rossignol : Act 1 "Voici l'endroit_ près de ces arbres" [La Cuisinière_ Le Chambellan_ Le Bonze_ Les Courtisans_ Le Rossignol]
+5579d5144
+< ERROR: <SOXCAAT12A8C143ABA TRXBZXO128F92D0C0C> So Fine  -  Sleeve & Lowman  !=  Sleeve And Lowman  -  So Fine
+5592d5156
+< ERROR: <SOGIADT12AC468A83C TRXQBMM12903D061C0> Philippe Clay  -  Je n'peux pas m'en empecher  !=  Boris Vian  -  Je n'peux pas m'empêcher
+5606d5169
+< ERROR: <SOCZYNM12AB01875C7 TRXIQKB128F9339D89> 衛蘭  -  Xia Ri Qing Qing  !=  Janice  -  Yi Ye Qing Qing
+5613d5175
+< ERROR: <SOWHYXM12AB01840CF TRXAHIN12903CAA1DE> Γιώργος Τσαλίκης  -  Zilevo - Live  !=  Giorgos Tsalikis  -  Zilevo
+5625d5186
+< ERROR: <SODRMJP12AB0184D3E TRXPGPD128F932D3A5> Christoph Genz  -  Cantata BWV 21: Sinfonia  !=  Neues Bachisches Collegium Musicum Leipzig  -  BACH - Sinfonia (BWV 21)
+5629d5189
+< ERROR: <SOXCPYV12A8C13EB68 TRXPPSN128F92CE5F3> T  -  R  !=  Thierry Hazard  -  21 Rue Saint-Martin
+5641d5200
+< ERROR: <SOZOBQS12A58A7CB7F TRXTYNM12903CBA659> Bratislava Opern Orchestra & Oliver Dohnanyl  -  Don Giovanni, Opera, K. 527 Act 1, Scene 1: Overture "Notte E Giorno Faticar"  !=  Bratislava Opera Soloists  -  Don Giovanni K. 527: Overture
+5644d5202
+< ERROR: <SOEXIJO12A8C14054D TRXUGES128F92F45B4> Дискотека Авария  -  Davay, Avariya! (bonus mix)  !=  Diskoteka Avariya  -  Davay_ Avariya!
+5648d5205
+< ERROR: <SOFKSGQ12AC3DFA5A2 TRXUVRQ12903CF94A4> C  -  2  !=  Cherry Poppin' Daddies  -  2:29 (Re-record_ Alternate Mix)
+5657d5213
+< ERROR: <SOENWCH12AB017B027 TRXLSVU128F9303327> 7 Seconds  -  Misty Mountain Hop  !=  Misty Mountain Hop  -  7 Seconds
+5669d5224
+< ERROR: <SOBZBYP12A8C1327CB TRXJNRT128F424B309> Carter the Unstoppable Sex Machine  -  Twenty Four Hours From Tulse Hill  !=  Carter USM  -  24 Minutes From Tulse Hill
+5699d5253
+< ERROR: <SOMKOKC12A6D4FC249 TRXDFNA128F424812C> André Carol Orchestra  -  Let It Snow, Let It Snow, Let It Snow (feat. Gil Kaupp, Ingo Erlhoff & Roberto Mandruzzato)  !=  ACO feat. Gil Kaupp_ Ingo Erlhoff_ Roberto Mandruzzato  -  Let It Snow_ Let It Snow_ Let It Snow
+5718d5271
+< ERROR: <SOBGQNQ12A58A7BB71 TRXXHVX128F42174B4> C.J. Chenier  -  I'm On A Wonder  !=  Clifton Chenier  -  I'm On The Wonder
+5743d5295
+< ERROR: <SOXRAQA12A8C137310 TRKMCLJ128F4273153> Apollo Four Forty  -  N'Existe Pas  !=  Apollo 440  -  Existe
+5753d5304
+< ERROR: <SOUSTMF12A58A7EBB6 TRKWMZR12903D03597> P  -  d  !=  Primordial Undermind  -  3rd Class Sissy
+5783d5333
+< ERROR: <SOYIOOY12A8C13F0FB TRKCUAJ128F9345932> Olivia Newton-John  -  Xanadu Dub Instrumental Mix  !=  The Olivia Project featuring Paula  -  Xanadu
+5803d5352
+< ERROR: <SOVCZRU12AB017E100 TRKBCPE128F92FD72B> Les Choeurs de l'Armée Rouge  -  Les Rossignols  !=  The Red Army Choir  -  Nightingales
+5805d5353
+< ERROR: <SOBHNED12AB01897EC TRKBNIM12903CD7749> Sergio Tiempo  -  Three Andalusian Dances: I. Ritmo (Rythm)  !=  Sergio Daniel Tiempo  -  Andalusische Dance - Ritmo+C62
+5817d5364
+< ERROR: <SONFKNU12AB0189FFF TRKFZJR12903CD9949> Funkagenda  -  Carrrrrramba (Monkey Mix)  !=  Paul Ritch  -  Carrrramba
+5820d5366
+< ERROR: <SOJWUJT12A6D4FBBE9 TRKFUPV128F42455F6> Radio-Symphonieorchester Ljubljana  -  Symphony No.5: In C-Sharp Minor: Adagietto  !=  Gustav Mahler  -  Symphonie Nr. 5: Adagietto
+5826d5371
+< ERROR: <SOMUZWO12A6D4F7D35 TRKQHKU128F1456E20> E  -  H  !=  Eazy-E  -  2 Hard Mutha's (Edited)
+5846d5390
+< ERROR: <SOVIWZP12AB018417B TRKZDZL128F933F587> Johann Pachelbel  -  In die Unbekannte: Kanon und Gigue in D-Dur Variation 6  !=  J. Pachelbel  -  Dans L'inconnu
+5848d5391
+< ERROR: <SOAEPNO12A8C13822D TRKIFHE128F4269159> The Karaoke Channel  -  There Goes My Heart Again [In the Style of Holly Dunn] {Karaoke Version}  !=  Sound Choice Karaoke  -  There Goes My Heart Again - Karaoke
+5850d5392
+< ERROR: <SOSGKZM12A81C20949 TRKITKK128F422B7C5> Cecilia Bartoli [Mezzo-Soprano]  -  Bellini: La Sonnambula / Act 2 - Ah, non giunge uman pensiero  !=  Cecilia Bartoli / International Chamber Soloists / Orchestra La Scintilla / Adam Fischer  -  Ah_ non giunge uman pensiero
+5863d5404
+< ERROR: <SOLVWAJ12AB0187048 TRKNHSR12903CDF79E> Peter Schmalfuss  -  Nocturne for Piano, No. 1 in B flat minor, Op. 9,1  !=  Ida Cernecká  -  Nocturne No. 1_ Op. 9 in B Minor
+5866d5406
+< ERROR: <SOHJGVN12AB017D5CC TRKNIUS128F92FDD1A> Frederik die kleine Maus  -  Laterne,Laterne (original)  !=  Frederik  -  Laterne_ Laterne
+5868d5407
+< ERROR: <SOMDEHE12AB017D511 TRKNUEF128F92F2931> 陳奕迅  -  Fu Kua - 2007 Live  !=  Eason Chan  -  Fu Kua
+5875d5413
+< ERROR: <SOZGURM12A8C13812B TRKPITF128F427E983> Big Maceo Merriweather  -  Since You Been Gone  !=  Big Maceo  -  Texas Blues
+5897d5434
+< ERROR: <SOQKUTO12A6D4F878C TRKUHGV128F148569B> Phyllis Bryn-Julson  -  Stravinsky : Le rossignol : Act 1 "Ah, le chant du rossignol" [Le Rossignol, Les Courtisans, Le Bonze, Le Chambellan, Le Pêcheur]  !=  Pierre Boulez  -  Stravinsky : Le rossignol : Act 1 "Ah_ le chant du rossignol" [Le Rossignol_ Les Courtisans_ Le Bonze_ Le Chambellan_ Le Pêcheur]
+5901d5437
+< ERROR: <SOYOKFK12AB018E36B TRKUEZP12903CBE2AE> D  -  D  !=  Dush Tray  -  20 Degrees Below (feat. Big Vic_ TayDaTay & UDI)
+5924d5459
+< ERROR: <SOVACBS12AB018804D TRKJQVT12903CD044D> Franz Liszt Chamber Orchestra  -  Dessert: Evening Romances: Romance  !=  Budapest Strings  -  Romanze
+5934d5468
+< ERROR: <SOHAIEV12A6D4F69A8 TRKSJFB128EF358AB6> Karaoke  -  You Are Not Alone (In The Style Of Michael Jackson)  !=  Various Artists: Karaoke - Ameritz  -  Karaoke - You Are Not Alone
+5936d5469
+< ERROR: <SOVARZL12A8C1301B3 TRKSXAA128F42642A1> Frank Yankovic  -  Barbara Polka  !=  Frankie Yankovic & His Yanks  -  Pennsylvania Polka
+5947d5479
+< ERROR: <SOYEOWO12A8AE453EA TRKVDBG128F423C15F> The Watts 103rd St Rhythm Band  -  A Dance, A Kiss And A Song (Remastered Mono Version)  !=  The Watts 103rd. Street Rhythm Band  -  A Dance_ A Kiss And A Song (Album Version)
+5976d5507
+< ERROR: <SOKOVAV12A58A7914D TRKXWEG128F421F5B5> C+C Music Factory  -  Cheyne Christian Tribal Edit (Featured on Pete Tong's Buzz Chart and 15 other dance charts)  !=  Freedom Williams of CandC Music Factory vs. RMD  -  Tribal Mix by Cheyne Christian
+6017d5547
+< ERROR: <SOKPVIJ12A8C13F38D TRYMYUL128F428427F> S  -  V  !=  Solomon  -  25 Variations And Fugue On A Theme By G.F. Handel For Piano_ Op. 24: Variation VIII
+6039d5568
+< ERROR: <SOYCEDD12AB018AF7B TRYCGKW12903CAD425> Ambient Music Therapy  -  Song of the Planets Tone for Meditation  !=  Relaxation and Meditation  -  Cosmic Chord Meditation Tone for Relaxation & Sleep
+6096d5624
+< ERROR: <SOIUSOD12AB0180B43 TRYIHYF128F931E1F8> Israel Philharmonic Orchestra  -  Winter: Allegro (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Allegro
+6108d5635
+< ERROR: <SOSRCYE12AB018477F TRYAZNR128F931D053> Chopin  -  Relaxing Breathing  !=  Massage Therapy Music  -  Chopin - Préludes_ Opus 28  n.13
+6116d5642
+< ERROR: <SOWJCES12A6D4F8CF3 TRYADJT128F1477F8A> Hollywood Musicals  -  Well, Did You Evah ? 1956  !=  Bing Crosby & Frank Sinatra  -  Well_ Did You Evah! [from High Society_ 1956]
+6143d5668
+< ERROR: <SOSBXHN12AB01820C2 TRYUSAW128F9312D51> 李雲迪  -  Chopin: Scherzo No.2 in B flat minor, Op.31  !=  Yundi Li  -  Scherzo No.2 in B flat minor_ Op.31
+6152d5676
+< ERROR: <SOEKOJE12AC4688741 TRYLTCW12903D0E003> Antonín Dvořák  -  Symphony No 8 In F Major Op. 88 - 3rd Movement - Allegro Grazioso – Molto Vivace  !=  ORF Radio Symphony Orchestra_ Milan Horvath  -  Symphony_ "English"_ No. 8 in G-Major_ op. 88: III. Allegretto grazioso
+6158d5681
+< ERROR: <SOHTCNH12A8C13AB73 TRYLOXO128F4293A3C> Otmar Suitner, Berlin Staatskapelle  -  Symphony No. 4 In E Minor, Op. 98: II. Andante Moderato  !=  Günter Wand;NDR-Sinfonieorchester  -  Symphony No. 4 in E minor opus 98/Andante moderato
+6177d5699
+< ERROR: <SOJNEJE12A6D4F9320 TRYSOBJ128EF349802> St. Martin's Orchestra  -  Mozart: Sonata for Piano No.1 in A major - K331 'Turkish March  !=  I Pulcini Musicali_ Le Dolci Note & Le Note Colorate  -  Alla Turca
+6184d5705
+< ERROR: <SOPOHJE12AB01816F2 TRYVBAM128F92EA2CD> Zahouania  -  Ya Rassoul Allah  !=  Cheba Zahouania  -  Achka Grave
+6188d5708
+< ERROR: <SOVRMXX12A58A7C1AD TRYVOWD12903D0AB28> Philharmonische Vereinigung Arte Sinfonica  -  Mazurka No. 3, F-Dur, op. 68  !=  Ida Cernecka  -  Mazurka_ F-Dur_ op. 68_3
+6197d5716
+< ERROR: <SOYOBZR12A8C135391 TRYOJDM128F426DFFE> Armonie Symphony Orchestra  -  Il Lago dei Cigni, Suite dal Balletto, Op. 20 : Danza spagnola  !=  Various Artists Interpreted by A.M.P.  -  Spanish Dance_ Op. 20 (Tchaikovsky)
+6208d5726
+< ERROR: <SOTKDWZ12A58A77A99 TRYXQLC128F427483C> T  -  0  !=  Training For Utopia  -  50_000 Screaming TFU Fans Can't Be Wrong (Throwing A Wrench Album Version)
+6210d5727
+< ERROR: <SOEFHUB12A8AE47EFA TRYXJVS128F424362B> T  -  C  !=  Taxiride  -  Can You Feel
+6213d5729
+< ERROR: <SOQULTQ12A8C14262F TRYKCXU128F92F79E6> Wolfgang Amadeus Mozart  -  Concerto for Piano and Orchestra No.23 in A major - K488 - Allegro (Part 1)  !=  Mozart Festival Orchestra_ Hélène Gàl  -  Konzert für Klavier und Orchester_ Nr. 23_ A-Dur_ KV 488: I. Allegro
+6223d5738
+< ERROR: <SOCTWXI12A8C1382B3 TRYKJFZ128F426388C> Party Time: Funky House  -  World, Hold On (Children Of The Sky) [Bob Sinclar vs Harlem Hustlers Remix]  !=  Bob Sinclar feat. Steve Edwards  -  World_ Hold On [Children of the sky][Bob Sinclar vs Harlem Hustlers Remix]
+6231d5745
+< ERROR: <SOVQIYZ12AB0180B33 TRYYCNR128F931E1F5> Israel Philharmonic Orchestra  -  Autumn: Allegro (From The Four Seasons)  !=  I Virtuosi Di Roma  -  Allegro
+6235d5748
+< ERROR: <SODKXGC12A6D4F607B TRYYUVT128F145336D> Deborah Polaski  -  Elektra : "Ich habe keine guten Nächte" [Klytämnestra, Elektra]  !=  Daniel Barenboim  -  Strauss_ R. : Elektra "Ich habe keine guten Nächte" [Klytämnestra_ Elektra]
